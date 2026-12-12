@@ -1,6 +1,6 @@
 """Do the complaints in the report still appear after the latest updates (2.0, 2026-08-25 onward)?
-Input: all 241 negative reviews in 5 languages since 2.0 = 53 from the existing sample (v2) + 188 newly classified (data/labels_recent_188.txt, v2 criteria)
-Output: data/sample_recent_neg_241_labeled_v2.csv (contains review text, not uploaded), results/recent_*.csv"""
+Input: all 241 negative reviews in 5 languages since 2.0 = 53 from the existing sample (v2) + 188 newly classified (data/labels_recent_188.txt, v2 criteria) -> v3 primary rule applied
+Output: data/sample_recent_neg_241_labeled_v3.csv (contains review text, not uploaded), results/recent_*.csv"""
 import pandas as pd
 D = lambda x: pd.to_datetime(x, utc=True, format="ISO8601")
 r = pd.read_csv("data/reviews_raw.csv", encoding="utf-8-sig", dtype={"review_id": str}); r["c"] = D(r.created_utc)
@@ -13,6 +13,20 @@ s2 = s[D(s.created_utc) >= "2026-08-25"][cols]
 rec = pd.concat([t[cols], s2], ignore_index=True); rec["c"] = D(rec.created_utc)
 assert len(rec) == 241 and rec.review_id.is_unique
 rec.drop(columns=["c"]).to_csv("data/sample_recent_neg_241_labeled_v2.csv", index=False, encoding="utf-8-sig")
+# v3: same primary-rule changes as the sample (scripts/08_apply_v3.py); the 53 also in the sample follow the sample's idx
+import glob
+ch = {}
+for f in glob.glob("data/labels_v3/primary_changes_*.txt"):
+    for l in open(f, encoding="utf-8"):
+        if l.strip(): k, v = l.split(); ch[k] = v
+idmap = dict(zip(s.review_id, s.idx.astype(str)))
+for i, row in rec.iterrows():
+    k = idmap.get(row.review_id, row.review_id)
+    if k in ch and ch[k] != row.label_primary:
+        labs = [row.label_primary] + (str(row.label_secondary).split() if pd.notna(row.label_secondary) else [])
+        assert ch[k] in labs
+        rec.at[i, "label_primary"] = ch[k]; rec.at[i, "label_secondary"] = " ".join(x for x in labs if x != ch[k])
+rec.drop(columns=["c"]).to_csv("data/sample_recent_neg_241_labeled_v3.csv", index=False, encoding="utf-8-sig")
 def sh(d):
     d = d[d.label_primary != "no_info"]; return (d.label_primary.value_counts(normalize=True) * 100).round(1).rename(f"n={len(d)}")
 spike = rec.c.between(pd.Timestamp("2026-11-23", tz="UTC"), pd.Timestamp("2026-12-01", tz="UTC"))
