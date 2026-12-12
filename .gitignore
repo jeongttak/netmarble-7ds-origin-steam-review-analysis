@@ -3,3 +3,5 @@ data/sample_*.csv
 data/labels_v1/
 data/validation/*.csv
 __pycache__/
+data/validation/*.xlsx
+data/validation/~$*

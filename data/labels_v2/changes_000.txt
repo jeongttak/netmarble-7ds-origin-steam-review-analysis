@@ -1,0 +1,28 @@
+30 content
+36 combat ip_story content
+49 bug_perf graphics content
+63 ip_story ux
+65 combat graphics bug_perf
+66 clone bug_perf graphics
+74 bm ux
+75 clone content
+94 ip_story clone bm
+105 censor
+124 ux bug_perf
+143 combat bm censor
+144 bug_perf content clone
+156 ip_story graphics
+164 content combat
+169 l10n ux
+192 bug_perf clone graphics
+197 combat grind ux
+199 ux
+203 content bug_perf graphics
+212 censor
+217 censor
+222 censor
+224 combat censor
+236 bug_perf graphics balance
+239 bug_perf graphics combat
+242 combat grind ip_story
+245 graphics combat clone
