@@ -1,0 +1,188 @@
+0 bug_perf ux balance
+1 grind bm combat
+2 bug_perf
+3 grind bug_perf bm
+4 clone
+5 bm balance combat
+6 bm
+7 other
+8 no_info
+9 no_info
+10 other
+11 balance
+12 no_info
+13 l10n
+14 bm clone
+15 bm
+16 bug_perf content
+17 no_info
+18 clone
+19 bm
+20 l10n
+21 balance bm bug_perf
+22 bug_perf bm
+23 ip_story content
+24 bug_perf
+25 no_info
+26 bug_perf content grind
+27 bug_perf
+28 bm
+29 bm
+30 bm
+31 bug_perf bm
+32 no_info
+33 bm content
+34 ops other
+35 bm content
+36 ops balance bm
+37 bm
+38 bm graphics content
+39 content ops bm
+40 l10n
+41 content
+42 bm
+43 bug_perf bm
+44 launch
+45 other
+46 other
+47 content bm ip_story
+48 ops
+49 bm balance bug_perf
+50 bm
+51 bm ops
+52 bug_perf bm ops
+53 clone
+54 no_info
+55 no_info
+56 launch clone
+57 bm content
+58 bm
+59 ux ip_story
+60 no_info
+61 bm
+62 ops balance bm
+63 bug_perf ops
+64 no_info
+65 balance bm ops
+66 no_info
+67 bug_perf
+68 no_info
+69 bug_perf bm
+70 bug_perf
+71 grind
+72 bm
+73 bug_perf
+74 combat
+75 bug_perf content
+76 launch
+77 balance
+78 ip_story clone
+79 combat
+80 bug_perf
+81 ux
+82 no_info
+83 bm
+84 no_info
+85 no_info
+86 no_info
+87 content bm bug_perf
+88 content ops
+89 no_info
+90 bm grind
+91 no_info
+92 no_info
+93 bug_perf
+94 launch
+95 no_info
+96 ops bm
+97 bug_perf
+98 bug_perf bm
+99 bm ops
+100 bug_perf content
+101 launch
+102 no_info
+103 bm
+104 launch
+105 no_info
+106 combat
+107 bm
+108 content bm
+109 no_info
+110 bm grind
+111 launch
+112 ux
+113 combat
+114 launch
+115 no_info
+116 ops
+117 bug_perf launch
+118 bm
+119 bug_perf ops
+120 no_info
+121 bug_perf l10n
+122 bug_perf combat ip_story
+123 content
+124 content bm bug_perf
+125 launch
+126 balance
+127 l10n
+128 bug_perf
+129 clone
+130 clone
+131 bug_perf
+132 clone
+133 bug_perf
+134 no_info
+135 graphics
+136 no_info
+137 no_info
+138 no_info
+139 bug_perf ux
+140 no_info
+141 bug_perf combat
+142 no_info
+143 no_info
+144 l10n
+145 no_info
+146 no_info
+147 no_info
+148 bm balance ops
+149 no_info
+150 no_info
+151 bug_perf
+152 no_info
+153 content
+154 launch
+155 launch
+156 no_info
+157 no_info
+158 bug_perf
+159 clone
+160 no_info
+161 no_info
+162 bug_perf
+163 no_info
+164 no_info
+165 ux ip_story
+166 bm
+167 no_info
+168 no_info
+169 no_info
+170 ip_story
+171 no_info
+172 no_info
+173 no_info
+174 bug_perf
+175 no_info
+176 bug_perf ux
+177 clone
+178 bug_perf
+179 ops
+180 ops
+181 bm
+182 bug_perf
+183 bug_perf ux
+184 bug_perf bm
+185 ux bug_perf
+186 no_info
+187 bug_perf
