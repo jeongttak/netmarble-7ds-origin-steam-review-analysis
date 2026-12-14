@@ -1,1189 +1,1189 @@
-﻿review_id,label_primary,label_secondary
-220869640,launch,
-221319257,launch,
-220847866,bug_perf,graphics
-220918116,clone,
-220879091,bug_perf,combat clone
-221573774,combat,
-220975389,no_info,
-220840767,launch,
-221809162,no_info,
-221006440,bug_perf,content
-220946984,bm,clone ip_story
-221398412,ip_story,bm clone
-230564122,balance,ip_story
-221051917,bm,
-225794522,no_info,
-221393036,bug_perf,content
-220863525,bm,ip_story
-228615541,no_info,
-221584181,bug_perf,
-220918783,no_info,
-231765135,launch,
-220878202,launch,
-223411566,grind,combat
-220846124,bug_perf,
-221580566,combat,clone bug_perf
-220867507,bug_perf,content
-228779900,bm,
-221075845,clone,content bm
-232214975,no_info,
-227427611,ops,bug_perf grind
-226633426,balance,
-224680487,no_info,
-222737955,bug_perf,
-220834899,no_info,
-231898895,grind,ops bug_perf
-221006697,bug_perf,
-222275495,launch,
-220861107,bug_perf,
-221314117,bug_perf,
-221633211,bug_perf,
-220964362,combat,content clone
-220837587,clone,
-220900758,bm,
-221558785,ip_story,clone
-220841777,bm,
-220837484,launch,
-221352515,clone,
-233776735,bm,ops
-220861495,bm,content
-221065352,bug_perf,
-222866427,launch,
-220943562,bug_perf,clone
-224328175,clone,bug_perf
-221340026,bug_perf,combat
-220858955,no_info,
-220848861,bug_perf,bm
-221060779,launch,
-221465628,no_info,
-220853044,content,bug_perf graphics
-220903272,bug_perf,combat
-221359604,bug_perf,
-228529710,clone,content
-221350082,bug_perf,
-220980142,ip_story,ux
-220994808,bm,bug_perf grind
-220850211,bm,bug_perf
-220977371,clone,bug_perf graphics
-224230902,bug_perf,
-220838977,clone,combat graphics
-220927003,balance,combat clone
-220921819,bug_perf,
-220971774,content,clone
-220837881,combat,grind clone
-226492162,clone,content combat
-220923129,bm,ux
-221106788,bug_perf,ops
-221685617,launch,
-221404273,grind,ops content
-228897504,launch,
-220871874,censor,
-220964019,bug_perf,
-220848555,combat,clone bm
-221419550,bug_perf,
-221038768,clone,
-225686553,bm,
-224490489,launch,
-220871101,bug_perf,clone
-221941168,launch,ops
-221143332,bug_perf,combat
-221160658,bm,grind
-221533303,launch,
-220907305,bug_perf,ops
-242262770,balance,bm
-221051171,launch,
-234077104,clone,bm ip_story
-233866935,clone,bug_perf
-220842449,bm,
-221103289,bug_perf,
-221999980,bug_perf,ops content
-221303314,bug_perf,
-221052665,bug_perf,
-220887589,bug_perf,
-232888300,no_info,
-221478061,clone,
-235740194,bug_perf,balance grind
-221191760,censor,
-224892214,launch,
-228787062,ip_story,bm
-235018294,bm,balance
-220860757,clone,
-220898213,launch,
-220941669,bug_perf,combat
-223902062,ops,bug_perf
-220841803,bug_perf,
-221103689,bug_perf,l10n
-223458188,content,grind ops
-220911609,launch,
-229546453,censor,
-220854037,grind,content bm
-220839530,launch,
-221231641,no_info,
-221052401,bug_perf,
-242129049,no_info,
-221157290,combat,clone bug_perf
-220896611,ux,bug_perf
-223027515,ip_story,
-220892222,launch,
-221237865,ops,balance
-221325845,bug_perf,
-227415490,bm,
-220872045,bug_perf,
-221552435,bug_perf,
-221696799,bug_perf,combat clone
-220960628,launch,
-220963017,bug_perf,
-220918787,bug_perf,ux
-226315908,bug_perf,ops
-221044628,bug_perf,
-221313430,no_info,
-221074087,no_info,
-220854643,bug_perf,
-220846661,bug_perf,content clone
-221661614,bug_perf,combat content
-221114289,combat,bm censor
-221255019,clone,
-220838072,ux,bm
-220904136,bm,
-221228639,bug_perf,
-220857186,bug_perf,clone combat
-235664311,bug_perf,
-220905487,launch,
-220848279,launch,
-223924518,bug_perf,content bm
-222908320,balance,grind combat
-221246983,combat,clone ux
-220839450,bm,combat
-220837570,ip_story,combat bm
-220891139,clone,
-220841993,no_info,
-221077546,ip_story,clone
-242536055,no_info,
-220863962,content,combat
-220969635,bug_perf,
-221055452,no_info,
-223736299,bm,bug_perf
-220870363,clone,
-220859319,ip_story,
-221603689,l10n,combat
-220848669,ip_story,
-220915453,bug_perf,clone
-221342791,launch,
-220913589,bug_perf,
-222213730,grind,
-220862638,launch,
-237425584,launch,content
-222727965,content,ux bm
-220881573,no_info,
-221020811,clone,
-221719564,clone,
-220942492,clone,
-220870491,no_info,
-224608015,other,
-220850115,bug_perf,ops
-226563724,bug_perf,
-220885179,grind,
-220865362,bug_perf,
-220945763,launch,l10n
-223930315,balance,bm combat
-230039858,no_info,
-220990282,bug_perf,
-221153192,bug_perf,combat ip_story
-225518743,bm,balance bug_perf
-221570849,launch,
-220903580,bug_perf,clone graphics
-227173010,bm,
-220956057,bm,ip_story bug_perf
-220866776,bug_perf,
-220952216,content,ux grind
-221690041,ux,
-220852220,bug_perf,
-221618305,no_info,
-223190460,clone,ip_story
-221337350,bug_perf,combat ops
-220839009,clone,
-222774914,bug_perf,
-220854619,combat,
-220877612,bug_perf,
-220857678,bug_perf,
-222092060,content,bug_perf grind
-221180382,clone,
-220840573,clone,bm ip_story
-222067871,no_info,
-220901537,censor,
-221523974,bm,content
-220838085,clone,
-220962916,no_info,
-220874863,bug_perf,
-221400574,content,
-220860380,censor,
-221003446,bug_perf,grind
-220866786,clone,bug_perf combat
-226596394,censor,
-221059632,bm,ip_story
-221017805,combat,bug_perf bm
-221224393,no_info,
-222715649,no_info,
-221096172,bug_perf,
-223222631,bug_perf,
-220951731,content,combat censor
-224325416,bug_perf,
-222794854,no_info,
-221035188,bug_perf,
-221069894,no_info,
-220912514,no_info,
-223180991,clone,content
-225880831,no_info,
-228273283,bm,
-220843733,bug_perf,graphics balance
-236349335,bug_perf,graphics combat
-220845866,clone,content
-225559163,combat,bm content
-220867415,bug_perf,clone
-220852216,graphics,combat clone
-221798157,balance,grind
-221858702,balance,combat ux
-222151432,combat,bm clone
-221010470,bug_perf,
-221778116,bug_perf,
-220868436,clone,grind
-220977420,launch,ux
-224883529,bug_perf,
-221939877,content,
-221052573,bug_perf,
-221044127,no_info,
-231658936,grind,bm content
-222711030,bug_perf,ip_story ops
-221054022,clone,launch bug_perf
-221702361,combat,balance
-221936845,combat,clone bug_perf
-220971391,bug_perf,ip_story
-220992265,clone,combat bug_perf
-220838211,launch,
-220844694,combat,bug_perf
-221047350,no_info,
-220922143,clone,
-231061748,ip_story,combat clone
-227453486,balance,content
-220981229,clone,
-222805970,bug_perf,bm ip_story
-225744627,ip_story,content bm
-220836363,launch,
-221027314,censor,clone bm
-220886658,bm,ops
-222062381,bug_perf,
-220981491,ip_story,bug_perf content
-220844626,other,content clone
-220841671,content,
-231726164,combat,bug_perf
-223037073,launch,
-221430658,bug_perf,
-234141922,bm,
-227726111,bug_perf,
-220955056,no_info,
-221650153,balance,combat
-226407259,content,
-220984807,clone,combat bug_perf
-220902668,bug_perf,
-235121719,bm,
-221068376,bug_perf,grind
-220875345,bug_perf,combat graphics
-227497387,clone,
-220838293,launch,
-225742627,content,clone
-220837244,clone,
-221819083,no_info,
-237449004,bm,
-220855445,bug_perf,graphics combat
-222317413,grind,content ip_story
-231813681,grind,balance ip_story
-237228789,graphics,ops
-221686126,launch,
-221035173,launch,
-220841943,clone,launch
-221818834,combat,bug_perf
-232867049,content,
-235182937,launch,
-224014932,no_info,
-222194809,balance,grind
-228889388,bm,balance ops
-220848185,launch,bug_perf combat
-243210124,ux,ip_story combat
-223151480,ip_story,clone combat
-220941446,clone,
-222692925,launch,
-221121588,launch,
-220887008,launch,
-220905686,bug_perf,
-221492993,no_info,
-220875789,bug_perf,clone ux
-220986746,bm,
-238021274,content,
-221806312,clone,
-223908123,ops,
-223670118,content,bm grind
-221063366,launch,
-221903418,no_info,
-221772823,bug_perf,
-222458732,bug_perf,bm content
-221573797,no_info,
-220841553,bug_perf,clone ux
-220836756,clone,
-221008434,clone,bug_perf combat
-220869831,bm,bug_perf
-221975857,grind,bug_perf
-220843449,clone,
-221016152,bug_perf,bm
-224924821,no_info,
-220835903,launch,
-224026015,no_info,
-221038857,bug_perf,clone
-220964441,combat,ip_story
-221042297,clone,combat
-221282515,bug_perf,ops combat
-220847218,bug_perf,
-221009343,bm,
-242694411,content,
-221079315,bug_perf,
-221989019,bug_perf,
-222856636,bug_perf,
-222888676,balance,bm bug_perf
-220851421,bug_perf,
-220834724,launch,
-225994752,bm,combat ip_story
-221063701,bm,ops
-220940174,launch,
-220863625,content,combat ip_story
-221442140,content,
-220871189,bug_perf,
-220916854,no_info,
-230756173,bug_perf,
-223135786,ops,bug_perf
-220859506,bug_perf,launch
-220914928,censor,bm graphics
-222094154,clone,
-220840332,content,clone
-220844586,bm,bug_perf
-223862692,balance,ops bug_perf
-238316491,bug_perf,
-225324096,bug_perf,ops
-225433255,bug_perf,content ip_story
-220870759,grind,clone
-220970508,no_info,
-222168610,ip_story,
-222919112,content,bug_perf
-220881401,bug_perf,
-220839642,graphics,bug_perf combat
-220945381,bm,bug_perf censor
-220840299,launch,
-221482509,bug_perf,grind
-231933212,bug_perf,
-221386335,bug_perf,ux combat
-221064475,bm,bug_perf combat
-220913529,launch,
-220849878,bug_perf,combat clone
-221082730,bm,balance ops
-221054885,launch,bug_perf
-220852699,clone,
-227462526,balance,bm grind
-238779647,bm,ops content
-221539448,ip_story,
-227240933,bm,ops
-226348217,clone,content bm
-227699552,grind,bug_perf bm
-220861809,censor,
-221242098,bm,
-221046213,bug_perf,combat ux
-221557699,clone,combat content
-239718605,clone,
-221563497,launch,bug_perf ip_story
-221366154,no_info,
-220886434,bm,
-225926670,no_info,
-220950431,bug_perf,
-221889817,launch,
-222097094,bug_perf,
-220888389,bm,bug_perf ip_story
-232111296,launch,bm content
-221644387,launch,bug_perf ip_story
-220902479,content,bm bug_perf
-221168316,launch,combat
-220859574,bug_perf,ip_story clone
-220838636,bug_perf,
-226233452,clone,bm
-220877937,clone,
-221337881,bug_perf,ops
-220904194,clone,
-220872707,censor,ux bug_perf
-220837649,launch,combat bug_perf
-220972145,no_info,
-220837307,launch,
-220890283,launch,ops
-221165831,no_info,
-221756001,clone,content
-229153330,bug_perf,
-220913798,graphics,clone content
-232556191,clone,
-220952399,bm,clone
-220852016,combat,clone graphics
-221069167,bug_perf,
-220850183,combat,clone
-221795437,bug_perf,
-221109256,clone,ip_story
-223908819,grind,clone
-220880435,bug_perf,
-221426153,bm,
-224635949,bm,clone
-220895057,bug_perf,censor
-234655945,bm,clone ip_story
-220905503,content,ux
-220918529,grind,
-223570854,clone,graphics combat
-243538957,bug_perf,
-221927032,no_info,
-221458417,bug_perf,clone
-234694883,other,
-222838904,launch,
-234683124,bm,content balance
-223275568,no_info,
-221240802,no_info,
-231195566,no_info,
-229718797,content,
-220864843,ip_story,clone
-220970512,launch,bug_perf
-220837314,bug_perf,combat ux
-223528660,balance,bm ops
-221072229,bug_perf,
-221006667,launch,
-220874160,bug_perf,clone content
-234384878,ops,bm content
-220858612,clone,combat ip_story
-227233433,no_info,
-220894099,bug_perf,
-227994246,bm,
-221250315,ip_story,
-238769795,bm,balance grind
-220869458,clone,
-221050178,combat,graphics content
-220834357,launch,
-221557975,launch,bug_perf ops
-220921797,launch,clone ops
-220833009,bug_perf,clone
-221132581,no_info,
-220840425,bug_perf,combat bm
-225424464,bug_perf,bm content
-220860545,bug_perf,
-224901693,bug_perf,
-223602838,launch,
-221890398,bug_perf,
-221203058,bug_perf,grind combat
-220867463,bm,
-224151153,content,clone
-221145930,balance,combat
-221345732,bug_perf,
-235660595,bm,bug_perf ops
-220945832,no_info,
-221020198,bug_perf,combat content
-221951557,bug_perf,bm balance
-221513258,launch,
-220844518,bug_perf,combat graphics
-220873982,no_info,
-237366750,bm,content grind
-233978899,bm,
-221471401,clone,
-227418289,bug_perf,launch ops
-221294143,bug_perf,
-222149050,bm,grind
-221244367,launch,bug_perf
-220971831,launch,
-221182075,grind,ux bm
-220846922,bug_perf,bm clone
-222212837,no_info,
-221251500,balance,content bug_perf
-227609557,no_info,
-239404705,bm,
-220966069,bm,
-235158536,ops,
-230979737,bug_perf,
-221279892,bug_perf,clone
-227902089,balance,ops bm
-234403675,no_info,
-220947778,bm,clone
-232366117,bm,content balance
-220976599,bug_perf,
-220962412,bug_perf,bm
-221838135,bug_perf,
-222379777,bug_perf,ops
-227421762,no_info,
-222718290,bug_perf,ux ip_story
-220987073,ops,grind
-220919998,bug_perf,
-235771106,ops,content
-220986722,bug_perf,
-222257427,launch,
-221502981,content,combat
-220898994,bug_perf,
-221153900,grind,bug_perf content
-221045109,bug_perf,combat launch
-224252096,clone,
-220919186,ux,combat bm
-220922921,combat,content
-221042237,bug_perf,
-221065166,bug_perf,
-221002758,bug_perf,combat ip_story
-223424619,launch,bug_perf
-220850809,balance,content
-221406261,bug_perf,clone launch
-220853859,bm,
-222383886,bug_perf,ops
-220871801,launch,
-222067975,no_info,
-221059324,launch,
-220985042,bug_perf,
-220843007,clone,combat bug_perf
-224316484,no_info,
-221003939,clone,
-225284416,no_info,
-221838388,no_info,
-220867642,clone,bug_perf bm
-220870249,censor,
-220850467,bug_perf,censor
-221054851,bm,ops
-220925981,launch,bug_perf balance
-220873807,bm,bug_perf
-220992316,no_info,
-220972306,launch,ip_story
-220904372,bug_perf,ops
-230840870,no_info,
-224318737,bug_perf,
-220919325,bug_perf,combat
-220895728,censor,bug_perf
-222215456,bug_perf,
-220911088,clone,
-221912969,bug_perf,
-227783963,balance,bug_perf grind
-220863166,launch,
-221818084,ux,
-220922574,clone,
-222294518,ops,
-224775660,ux,combat
-220870316,bug_perf,
-225355844,bm,bug_perf
-220962871,bug_perf,clone combat
-222492818,bug_perf,bm
-221409991,bug_perf,launch
-220964095,bm,combat grind
-223954656,bug_perf,combat ux
-220873415,censor,bug_perf
-227292775,content,grind
-220880453,combat,balance graphics
-221018345,grind,ux
-221182293,combat,bug_perf
-223724735,bug_perf,
-220988114,clone,combat content
-240801476,bm,other balance
-220843794,ux,bug_perf bm
-221674967,no_info,
-241986923,no_info,
-220841519,launch,bug_perf l10n
-221706252,grind,
-237722878,bug_perf,l10n content
-220900535,bm,balance ux
-221875663,combat,grind balance
-221302755,clone,
-221264027,combat,
-221656853,bug_perf,bm grind
-222316716,bug_perf,
-220891799,clone,
-222517993,bm,
-220836867,bm,clone
-221949336,bug_perf,
-220836332,clone,
-220842817,bm,bug_perf
-220960215,bug_perf,bm
-221708187,ux,ip_story
-238038340,bm,
-220871956,combat,
-221441253,bug_perf,
-221030761,content,
-220941250,launch,bug_perf
-222129109,bug_perf,balance grind
-220835872,bug_perf,l10n
-223675806,ip_story,bug_perf
-223912123,launch,
-235855380,bug_perf,
-220887729,combat,
-222352923,bug_perf,
-221104929,l10n,combat clone
-221130048,censor,
-220876480,ux,bug_perf
-220842455,no_info,
-220888747,launch,bug_perf
-228173631,ops,bug_perf
-222150520,bug_perf,ops
-220986309,bug_perf,
-220953726,censor,bug_perf grind
-220898033,bug_perf,ops
-222666367,grind,bug_perf l10n
-222436279,clone,combat ip_story
-220848052,bm,clone
-220984026,no_info,
-227383595,ip_story,
-221600931,no_info,
-220984203,bug_perf,
-220861576,combat,ip_story graphics
-221164904,bm,combat bug_perf
-221170174,clone,combat bug_perf
-221298931,ops,
-224222865,bm,bug_perf
-230917599,no_info,
-241522923,content,bm grind
-221024265,clone,
-222421259,bm,bug_perf
-223141703,bm,grind
-221224774,ip_story,
-220887697,clone,bm content
-221356557,ip_story,bug_perf
-224979079,bm,
-221017833,bug_perf,
-223021451,content,bm balance
-220945624,bm,bug_perf
-220836148,clone,bm
-221842690,bug_perf,ops
-221197913,launch,bug_perf
-221254986,launch,
-221769494,combat,
-222242785,ops,clone bug_perf
-226550088,launch,bug_perf
-220841334,bm,combat
-222186147,bug_perf,ops grind
-228831316,bm,content ip_story
-221020039,ux,graphics
-233739542,bug_perf,bm
-222664750,clone,bug_perf
-221092871,bug_perf,
-221090968,bug_perf,bm
-220918797,bug_perf,
-220952219,graphics,content bm
-221436990,bug_perf,
-222930760,bug_perf,balance combat
-221647703,launch,
-227159973,ops,
-220975761,bug_perf,
-220949826,bug_perf,ops
-221602687,content,
-225392418,bm,balance
-221079869,bug_perf,
-228436427,grind,clone combat
-220946926,combat,bug_perf
-220841547,clone,
-223272090,bm,launch ops
-221720319,bug_perf,
-221581500,bm,grind bug_perf
-221654207,no_info,
-220890843,censor,
-220848308,bug_perf,balance
-226487343,bm,combat grind
-221119414,combat,
-220872194,bm,bug_perf combat
-221181822,balance,grind bm
-220839488,ip_story,
-220966364,no_info,
-220895216,combat,
-222032636,launch,
-223993549,ip_story,content
-220910443,bm,bug_perf ip_story
-221210427,ux,combat
-220841653,bug_perf,clone ip_story
-220958649,combat,bm
-220985250,combat,bm
-220899929,bug_perf,
-228258732,ip_story,graphics bug_perf
-220906850,bug_perf,content clone
-221340113,bug_perf,
-222443250,clone,
-225309152,bug_perf,
-235300608,bm,clone bug_perf
-220904979,launch,
-221795423,bm,
-220903178,no_info,
-222008802,graphics,combat bug_perf
-224658400,bug_perf,grind balance
-227294187,ip_story,
-220926829,bm,clone
-220890418,bug_perf,
-221552198,combat,ux graphics
-221846385,bug_perf,ops
-220899725,bug_perf,
-221251394,combat,
-224245582,bug_perf,
-223671922,bug_perf,grind content
-221817944,bug_perf,
-220947743,clone,
-220837287,ux,
-220839829,combat,clone
-225308522,bug_perf,combat
-220852841,no_info,
-233222641,ux,
-222139941,ux,bm balance
-221486893,no_info,
-221870133,bug_perf,
-221438007,content,launch
-220862320,clone,l10n
-220886638,bm,
-220888932,bug_perf,
-221071554,bug_perf,
-222886592,no_info,
-221254196,clone,
-220973512,launch,
-221076861,bug_perf,ip_story balance
-221115689,content,
-220861770,clone,graphics bm
-223425230,clone,
-220839939,launch,
-226548104,balance,graphics content
-220947081,combat,
-221018883,bug_perf,
-220892681,no_info,
-220850077,clone,bug_perf
-221821538,no_info,
-221585993,clone,grind content
-220972918,launch,bug_perf ops
-221259284,no_info,
-223757835,grind,ops balance
-224405095,bm,grind
-223681374,bug_perf,combat
-220850743,bug_perf,
-220841283,launch,
-220918566,launch,
-220840765,launch,
-220844725,bug_perf,
-220836276,bug_perf,
-220959917,bm,clone
-221141472,bug_perf,
-221358534,no_info,
-221104037,no_info,
-222231664,content,bug_perf combat
-221259628,grind,bm content
-230596003,bug_perf,ops
-221326134,bug_perf,bm
-220864907,bm,ops clone
-220887997,no_info,
-221360229,launch,ops
-222505752,content,bm clone
-220905073,no_info,
-220854900,no_info,
-221061236,grind,combat bm
-220979374,balance,clone
-222554844,bm,content balance
-220979980,combat,grind
-220843271,launch,
-224975119,no_info,
-221703230,bm,
-222930903,balance,ops bug_perf
-220880373,clone,
-221249942,combat,bug_perf
-220874347,combat,bug_perf clone
-221401859,launch,
-220954488,clone,bug_perf
-222850616,bug_perf,
-221142164,bug_perf,
-243457773,balance,ops
-221326193,clone,content
-232222562,combat,bug_perf clone
-220905791,bug_perf,
-221874594,clone,combat bug_perf
-220879605,combat,clone
-221795096,bug_perf,
-220866557,bug_perf,clone
-221245022,graphics,content bug_perf
-239931987,launch,
-223226024,bug_perf,clone
-224102099,launch,
-220844177,bug_perf,
-221017066,bug_perf,combat bm
-220955766,bm,clone
-230237696,combat,bug_perf bm
-222300643,bug_perf,bm
-220908321,balance,grind clone
-220867855,bug_perf,combat graphics
-225658315,bm,
-220844963,combat,content ux
-221690392,bug_perf,
-220907377,bug_perf,bm
-239334987,bug_perf,ux
-220853170,bug_perf,
-220874706,no_info,
-221346445,bug_perf,graphics
-221172489,bug_perf,
-220843114,l10n,combat
-228880343,ip_story,combat
-236384041,bug_perf,
-221224455,no_info,
-220871477,clone,content ip_story
-223130208,clone,
-220857868,graphics,combat bm
-224667592,clone,combat balance
-220844190,bm,
-220999597,bug_perf,
-222655947,bm,
-222847573,clone,
-220925471,l10n,bug_perf
-225113826,bug_perf,ops
-222080820,ip_story,bm ux
-221083783,combat,content
-220852192,bm,bug_perf
-222834123,ops,l10n bug_perf
-220867539,launch,
-220960191,content,
-221046650,bug_perf,ux
-220891740,bug_perf,combat
-220865052,launch,
-221666563,ux,combat
-230210692,launch,combat bug_perf
-220950418,clone,bug_perf combat
-241424487,no_info,
-221545929,bm,grind ux
-220833937,launch,
-221543537,balance,bug_perf
-220836089,launch,
-221024299,no_info,
-221095444,bug_perf,ux
-229342046,no_info,
-221016503,no_info,
-220909982,bug_perf,launch
-221319960,bm,balance ip_story
-223192791,clone,
-220924653,ops,content
-221034159,bm,grind bug_perf
-221360852,ops,grind
-221157506,bug_perf,
-220955122,launch,ops
-221005939,no_info,
-234787495,ops,bm balance
-225266100,clone,
-224274392,clone,ip_story
-220851164,bug_perf,ip_story
-220982704,ux,balance
-221203151,no_info,
-221535344,ip_story,
-221740961,grind,
-221073787,bug_perf,
-222442872,clone,
-221434085,launch,
-221891569,bug_perf,
-221360868,clone,ux combat
-222439739,bug_perf,
-221437991,balance,grind
-220849945,clone,
-221053223,bug_perf,
-220874229,bug_perf,content bm
-220851078,graphics,bug_perf combat
-227156805,bug_perf,ops
-220868834,bm,
-228773078,no_info,
-222708456,combat,bug_perf
-220837650,combat,
-228790612,clone,bm balance
-221214230,bug_perf,
-233091627,bm,
-220867232,no_info,
-222396844,grind,content
-221636232,censor,combat
-220978637,clone,
-221663870,no_info,
-220869759,bug_perf,
-221240843,bug_perf,balance
-220882168,ip_story,bm clone
-221605551,bug_perf,
-220919518,clone,
-220988446,censor,
-232620658,bug_perf,
-220863342,l10n,bm ux
-223773706,no_info,
-221336399,content,
-220835987,ip_story,ux
-222223780,launch,
-220986942,no_info,
-220889407,combat,ip_story
-220911693,no_info,
-224754402,no_info,
-220983440,combat,balance bug_perf
-222227943,bug_perf,
-221273626,bug_perf,bm
-222269321,launch,
-220844540,no_info,
-220867973,no_info,
-226091319,bug_perf,graphics
-234370710,ux,
-225674763,launch,
-233695527,no_info,
-220839280,bm,ip_story
-220974909,launch,ip_story bug_perf
-221415078,bug_perf,
-220946371,bug_perf,
-220998149,launch,
-221448862,bug_perf,balance
-221816183,bug_perf,
-234673726,clone,combat bm
-222451693,launch,clone content
-227201379,bug_perf,
-227625744,bm,
-220835542,launch,ux bug_perf
-225924518,ip_story,bm bug_perf
-220970006,no_info,
-220854454,bug_perf,
-220881894,bug_perf,bm
-221749781,combat,censor bm
-222132062,bug_perf,grind balance
-221043378,content,bug_perf
-221465539,bm,
-222832630,no_info,
-225311653,bug_perf,graphics
-221209635,bug_perf,clone
-220848453,launch,ops
-222554335,bug_perf,
-221752678,launch,
-221080228,balance,
-221551689,bug_perf,clone ux
-223049248,censor,
-221912715,bug_perf,
-221081998,bug_perf,balance grind
-220908832,combat,ux bm
-222514047,clone,content
-222967101,clone,
-220883749,no_info,
-221027407,no_info,
-220921653,bm,clone
-225518337,combat,content bm
-220900543,no_info,
-220875231,bug_perf,ux bm
-230157866,no_info,
-220913198,no_info,
-220963050,balance,
-222034548,bug_perf,ops ux
-220875348,no_info,
-220966984,clone,bug_perf combat
-220848316,bug_perf,clone
-220960339,bm,
-225036165,bug_perf,
-220842558,bug_perf,launch
-223757618,content,grind
-222799796,bm,grind ops
-220853313,graphics,content ip_story
-220852891,bug_perf,
-240647955,content,balance
-221183367,no_info,
-225704776,bug_perf,bm
-230591357,bm,balance
-220857500,combat,ux
-222002303,bug_perf,content ops
-220881903,combat,graphics
-221595845,combat,bug_perf
-227565918,bm,balance
-220859759,clone,graphics
-222027848,launch,
-221606123,no_info,
-221074344,bug_perf,
-221620073,no_info,
-220899241,launch,
-220871139,ops,clone bm
-220859374,no_info,
-220841866,censor,
-221441567,no_info,
-220897033,clone,
-220926638,bug_perf,
-220883550,no_info,
-220881981,ip_story,combat clone
-220963749,bug_perf,
-221039531,bug_perf,ops
-221581960,bug_perf,
-233791391,clone,
-233736346,bug_perf,
-233695156,grind,combat content
-233640260,bug_perf,ux balance
-233789182,bm,grind bug_perf
-233795696,bm,combat balance
-233858511,no_info,
-233822748,other,
-233882950,no_info,
-233801986,bm,
-234036022,l10n,
-233903185,balance,
-233982901,no_info,
-233894485,other,ops
-234089586,bm,ip_story
-234078919,bm,clone balance
-234104402,bug_perf,content
-234108011,no_info,
-234192913,l10n,
-234111873,clone,
-234148293,bm,
-234205021,bug_perf,
-234196352,balance,bm bug_perf
-234197805,bm,bug_perf
-234254363,bug_perf,ops grind
-234226957,no_info,
-234204624,grind,ip_story
-234270755,bm,
-234311868,bug_perf,bm
-234270130,bug_perf,
-234283322,bm,
-234315947,no_info,
-234376071,bm,content ops
-234308120,bm,
-234390495,bm,content ops
-234480102,bm,graphics content
-234389888,ops,bm balance
-234449461,bm,
-234394067,ops,balance bm
-234481586,ops,content bm
-234492103,l10n,
-234576613,bm,
-234526843,content,ops grind
-234702506,launch,
-234808209,other,
-234853791,ops,
-234804534,other,
-234902295,bm,
-234677104,bug_perf,bm
-234962926,bm,ops
-234965768,ops,bug_perf bm
-235002784,clone,
-235024462,no_info,
-234874028,bm,balance bug_perf
-234831359,balance,bm content
-235025911,no_info,
-235182772,bm,
-235132873,bm,content ops
-235112777,launch,clone content
-235292158,no_info,
-235296279,bm,
-235315833,bug_perf,ops
-235313951,ops,balance bm
-235331289,no_info,
-235222175,ux,bm ip_story
-235353833,no_info,
-235355713,bug_perf,
-235446683,bug_perf,
-235409956,ops,
-235423171,bug_perf,bm ops
-235502181,bm,ops
-235333537,ops,bm content
-235521265,bug_perf,ops
-235532599,combat,
-235546132,content,ops bm
-235458389,grind,bug_perf
-235711538,balance,combat
-235689682,launch,
-235853724,ux,
-235747825,ip_story,clone
-235923005,bm,
-235819786,bug_perf,
-236099233,no_info,
-235773521,combat,bug_perf
-235916284,no_info,
-236099268,no_info,
-236173496,no_info,
-236520536,content,ops
-236227238,content,bm bug_perf
-236544913,no_info,
-236656428,grind,bm
-236879000,bug_perf,
-236668223,no_info,
-236914661,launch,
-236818163,no_info,
-237152760,no_info,
-237220146,bug_perf,bm
-237248108,bug_perf,content
-237185972,ops,bm
-237217563,bug_perf,
-237423751,launch,
-237437203,no_info,
-237568434,bm,
-237972101,combat,content
-237853777,no_info,
-237223984,content,grind bm
-237833063,launch,
-238023345,bm,
-238059035,content,bm grind
-238144711,launch,
-238096164,no_info,
-238107398,bm,grind
-238154233,ux,combat
-238595798,no_info,
-238176982,combat,balance bm
-238373009,launch,
-238653885,no_info,
-239189125,no_info,
-239344419,ops,bug_perf balance
-239149756,bug_perf,ops
-239007080,bug_perf,launch
-239049713,bm,grind
-239828574,content,
-239371789,bug_perf,combat ip_story
-240645046,balance,
-240175898,launch,
-240109626,bm,content bug_perf
-240771825,clone,
-240836951,clone,
-240665100,l10n,ux bug_perf
-240821640,bug_perf,
-240810191,clone,
-240736696,launch,
-240842992,bug_perf,
-240890637,no_info,
-240966488,graphics,
-241114432,no_info,
-241120023,no_info,
-241216897,bug_perf,
-241327549,no_info,
-241237881,no_info,
-241056705,no_info,
-241279561,bug_perf,combat clone
-241351580,no_info,
-241353073,l10n,
-241497547,no_info,
-241464720,no_info,
-241482810,no_info,
-241578183,no_info,
-241752576,no_info,
-241673010,bug_perf,
-241565014,bm,grind ops
-241772216,launch,
-241625348,no_info,
-241757960,content,
-241789921,launch,
-241817862,no_info,
-241836942,clone,
-241877206,no_info,
-241802421,grind,
-241923547,no_info,
-242010773,bug_perf,
-242053038,no_info,
-242118853,bm,
-242083011,no_info,
-242128255,no_info,
-241833428,bug_perf,launch
-242174232,no_info,
-242279598,ip_story,
-242460622,no_info,
-242100253,ux,content
-242276761,no_info,
-242491914,no_info,
-242650886,no_info,
-242481699,no_info,
-242599184,bug_perf,
-242808734,bug_perf,
-242770027,clone,
-243220560,bm,
-243187846,ops,combat
-242691798,bug_perf,ux
-243502684,bug_perf,
-243509661,bug_perf,bm
-243336879,bug_perf,
-243518180,no_info,
-243138064,censor,combat
-243546866,bug_perf,
-243516356,ux,bug_perf
+﻿review_id,complaints,label_primary
+220918116,clone,clone
+221319257,launch,launch
+220879091,graphics clone bug_perf combat ip_story,bug_perf
+220869640,launch,launch
+221573774,combat,combat
+220975389,no_info,no_info
+221809162,no_info,no_info
+220840767,launch,launch
+221006440,bug_perf content,bug_perf
+220946984,bm clone ip_story,bm
+221393036,bug_perf content,bug_perf
+220847866,bug_perf graphics,bug_perf
+225794522,no_info,no_info
+230564122,ip_story balance bm,balance
+221398412,ip_story bm clone,ip_story
+221051917,bm,bm
+221584181,bug_perf,bug_perf
+220863525,ip_story bm,bm
+220918783,no_info,no_info
+227427611,ops bug_perf grind bm,ops
+228615541,no_info,no_info
+220878202,launch,launch
+223411566,grind combat,grind
+220846124,bug_perf,bug_perf
+231765135,launch,launch
+221580566,clone combat bug_perf content,combat
+220867507,content bug_perf,bug_perf
+221075845,clone content ux bm,bm
+228779900,bm,bm
+232214975,no_info,no_info
+226633426,balance,balance
+224680487,no_info,no_info
+222737955,bug_perf,bug_perf
+221006697,bug_perf,bug_perf
+220834899,no_info,no_info
+231898895,grind ops bug_perf,grind
+222275495,launch,launch
+220861107,bug_perf,bug_perf
+220837587,clone,clone
+220900758,bm,bm
+221314117,bug_perf,bug_perf
+221633211,bug_perf,bug_perf
+233776735,bm ops,bm
+220861495,content bm,bm
+221558785,ip_story clone,ip_story
+220841777,bm,bm
+221352515,clone,clone
+220964362,graphics combat content clone bm,combat
+222866427,launch,launch
+220853044,graphics bug_perf ip_story content,bug_perf
+220837484,launch,launch
+224328175,clone bug_perf,bug_perf
+221065352,bug_perf,bug_perf
+220943562,bug_perf clone,bug_perf
+221340026,bug_perf combat,bug_perf
+221060779,launch,launch
+220848861,bug_perf bm,bug_perf
+220858955,no_info,no_info
+221465628,no_info,no_info
+220903272,combat bug_perf,bug_perf
+228529710,clone content,clone
+221359604,bug_perf,bug_perf
+221350082,bug_perf,bug_perf
+220980142,ip_story ux,ip_story
+220838977,clone combat graphics bug_perf,combat
+220977371,clone bug_perf graphics,clone
+220994808,bm balance bug_perf,bm
+220850211,bm bug_perf,bm
+224230902,bug_perf,bug_perf
+220921819,bug_perf,bug_perf
+220923129,ux bm,bm
+220837881,combat ux clone ops grind,combat
+220927003,combat balance,balance
+221106788,bug_perf ops,bug_perf
+220971774,content clone,content
+220848555,combat clone bm,combat
+226492162,clone bug_perf bm content combat ip_story,clone
+221685617,launch,launch
+228897504,launch,launch
+220964019,bug_perf,bug_perf
+221419550,bug_perf,bug_perf
+220871874,censor,censor
+221038768,clone,clone
+224490489,launch,launch
+225686553,bm,bm
+221404273,ops grind content,ops
+220871101,bug_perf clone,bug_perf
+221941168,launch,launch
+221143332,bug_perf,bug_perf
+242262770,balance bm,balance
+221533303,launch,launch
+221160658,grind bm,grind
+221051171,launch,launch
+220907305,bug_perf ops,bug_perf
+234077104,clone bm ip_story,clone
+221999980,bug_perf content ops,bug_perf
+220842449,bm,bm
+221103289,bug_perf,bug_perf
+233866935,clone bug_perf,clone
+221052665,bug_perf,bug_perf
+220887589,bug_perf,bug_perf
+221303314,bug_perf,bug_perf
+232888300,no_info,no_info
+221478061,clone,clone
+221191760,censor,censor
+235018294,bm balance,bm
+224892214,launch,launch
+220898213,launch,launch
+228787062,ip_story,ip_story
+220860757,clone,clone
+235740194,bug_perf balance grind content,bug_perf
+223902062,ops bug_perf,ops
+220941669,bug_perf combat,bug_perf
+220841803,bug_perf,bug_perf
+223458188,content grind,content
+220911609,launch,launch
+221103689,bug_perf l10n,bug_perf
+220854037,grind ops content bm launch,grind
+221052401,bug_perf,bug_perf
+221231641,no_info,no_info
+220839530,launch,launch
+221157290,combat bug_perf clone,combat
+229546453,ops,ops
+242129049,no_info,no_info
+223027515,ip_story,ip_story
+221325845,bug_perf,bug_perf
+221237865,ops grind balance,ops
+220892222,launch,launch
+220896611,ux bug_perf content bm,ux
+220872045,bug_perf,bug_perf
+227415490,bm,bm
+221552435,bug_perf,bug_perf
+220960628,launch,launch
+220963017,bug_perf,bug_perf
+220838072,ux bm,ux
+221044628,bug_perf,bug_perf
+226315908,bug_perf,bug_perf
+220918787,bug_perf,bug_perf
+221313430,no_info,no_info
+221696799,bug_perf graphics combat clone content,bug_perf
+221074087,no_info,no_info
+220854643,bug_perf,bug_perf
+220846661,bug_perf content clone,bug_perf
+221255019,clone,clone
+221661614,bug_perf graphics combat content,bug_perf
+221228639,bug_perf,bug_perf
+220904136,bm,bm
+235664311,bug_perf,bug_perf
+223924518,bug_perf content bm,bug_perf
+221114289,combat bug_perf bm censor clone content ux,combat
+220905487,launch,launch
+221246983,combat clone ux grind balance,combat
+220857186,bug_perf ip_story clone combat bm,bug_perf
+220848279,launch,launch
+221077546,clone ip_story,clone
+222908320,grind balance combat,balance
+220891139,clone,clone
+220841993,no_info,no_info
+220839450,bm combat,bm
+242536055,no_info,no_info
+221055452,no_info,no_info
+223736299,bm bug_perf,bm
+220848669,ip_story,ip_story
+220863962,content ux combat,content
+220969635,bug_perf,bug_perf
+220915453,clone bug_perf,bug_perf
+220837570,graphics ip_story combat bm l10n censor,combat
+220870363,clone,clone
+221603689,l10n ux,l10n
+221342791,launch,launch
+222213730,grind,grind
+220859319,ip_story,ip_story
+220913589,bug_perf,bug_perf
+220862638,launch,launch
+221020811,clone,clone
+237425584,launch content,launch
+221719564,clone,clone
+220881573,no_info,no_info
+224608015,other,other
+222727965,content ux grind bm,content
+220945763,launch,launch
+220885179,grind,grind
+220942492,no_info,no_info
+220870491,no_info,no_info
+220865362,bug_perf,bug_perf
+226563724,bug_perf,bug_perf
+220850115,bug_perf,bug_perf
+230039858,no_info,no_info
+221153192,bug_perf combat ip_story,bug_perf
+223930315,bm combat balance,balance
+227173010,bm,bm
+220990282,bug_perf,bug_perf
+221570849,launch,launch
+220903580,bug_perf clone ux graphics,bug_perf
+220866776,bug_perf,bug_perf
+225518743,bm balance other,bm
+220852220,bug_perf,bug_perf
+220956057,bm bug_perf ip_story balance ops,bm
+221690041,ux,ux
+221618305,no_info,no_info
+220952216,content ux grind,content
+223190460,clone ip_story,clone
+221337350,bug_perf combat ops,bug_perf
+220854619,combat,combat
+220839009,no_info,no_info
+222774914,bug_perf,bug_perf
+220877612,bug_perf,bug_perf
+221180382,clone,clone
+222092060,content grind graphics bug_perf combat balance,content
+222067871,no_info,no_info
+220840573,clone bm ip_story,clone
+220901537,censor,censor
+221523974,bm content,bm
+220857678,bug_perf,bug_perf
+220962916,no_info,no_info
+220838085,clone,clone
+221400574,content,content
+220874863,bug_perf,bug_perf
+220860380,censor,censor
+221003446,bug_perf balance grind,bug_perf
+220866786,clone combat bug_perf,clone
+221059632,bug_perf bm ip_story,bm
+226596394,censor,censor
+221017805,combat bug_perf bm,combat
+222715649,no_info,no_info
+221224393,no_info,no_info
+221096172,bug_perf,bug_perf
+223222631,bug_perf,bug_perf
+223180991,clone ip_story,ip_story
+222794854,no_info,no_info
+220951731,censor combat content,content
+224325416,bug_perf,bug_perf
+221035188,bug_perf,bug_perf
+220912514,no_info,no_info
+221069894,no_info,no_info
+225880831,no_info,no_info
+220845866,clone content,clone
+220843733,bug_perf graphics balance l10n,bug_perf
+228273283,bm,bm
+236349335,bug_perf graphics combat bm,combat
+221798157,balance grind,balance
+225559163,combat content grind bm bug_perf ops,bm
+220867415,clone bug_perf,bug_perf
+222151432,clone combat content bm,combat
+221010470,bug_perf,bug_perf
+220852216,graphics content combat clone bug_perf,graphics
+221778116,bug_perf,bug_perf
+220868436,clone,clone
+221939877,content,content
+220977420,launch ux,launch
+231658936,content grind bm,bm
+224883529,bug_perf,bug_perf
+221858702,combat ux ip_story,combat
+221044127,no_info,no_info
+221052573,bug_perf,bug_perf
+221054022,clone launch bug_perf,clone
+221702361,combat balance,combat
+222711030,bug_perf ip_story ops,bug_perf
+221936845,clone ux combat bug_perf,combat
+220971391,bug_perf ip_story,bug_perf
+220838211,launch,launch
+220844694,combat bug_perf,combat
+220992265,clone combat bug_perf bm,clone
+221047350,no_info,no_info
+220922143,clone,clone
+227453486,balance ux,balance
+231061748,ip_story combat graphics clone,ip_story
+222805970,bug_perf bm ip_story,bug_perf
+225744627,ip_story content bm grind other,ip_story
+220836363,launch,launch
+220981229,clone,clone
+221027314,censor clone bm,censor
+220886658,bm,bm
+234141922,bm,bm
+220981491,ip_story bug_perf content combat,ip_story
+222062381,bug_perf,bug_perf
+231726164,combat bug_perf,combat
+220844626,other content clone combat ip_story bug_perf,other
+220841671,content,content
+227726111,bug_perf,bug_perf
+223037073,launch,launch
+221430658,no_info,no_info
+220875345,combat graphics bug_perf,bug_perf
+220955056,no_info,no_info
+226407259,content,content
+221650153,combat balance,balance
+220902668,bug_perf,bug_perf
+220984807,clone combat bug_perf other,clone
+235121719,bm,bm
+225742627,content clone,content
+221068376,content grind,content
+220837244,clone,clone
+220838293,launch,launch
+221819083,no_info,no_info
+237449004,bm,bm
+227497387,no_info,no_info
+220841943,launch clone,clone
+222317413,content grind combat bm ip_story,grind
+220855445,bug_perf graphics combat,bug_perf
+221818834,bug_perf combat,combat
+237228789,graphics,graphics
+221035173,launch,launch
+221686126,launch,launch
+231813681,grind balance combat ip_story,grind
+232867049,content,content
+235182937,launch,launch
+224014932,no_info,no_info
+220848185,launch bug_perf combat ops,launch
+243210124,clone ux ip_story combat,ux
+222692925,launch,launch
+228889388,grind ops bm balance bug_perf,balance
+222194809,bug_perf balance,bug_perf
+220941446,clone,clone
+223151480,clone graphics content ip_story combat,ip_story
+221121588,launch,launch
+220875789,bug_perf clone ux,bug_perf
+220887008,launch,launch
+221492993,no_info,no_info
+223670118,content bm,content
+220986746,bm,bm
+220905686,bug_perf,bug_perf
+238021274,content,content
+221806312,clone,clone
+223908123,ops,ops
+221903418,no_info,no_info
+221063366,launch,launch
+221772823,bug_perf,bug_perf
+222458732,bug_perf bm ops content,bug_perf
+221573797,no_info,no_info
+220836756,clone,clone
+220869831,bug_perf bm,bm
+221016152,bug_perf bm,bug_perf
+221008434,clone bug_perf combat,clone
+220841553,bug_perf clone ux,bug_perf
+221975857,grind bug_perf,grind
+220835903,launch,launch
+221038857,bug_perf clone,bug_perf
+224924821,no_info,no_info
+221042297,clone combat,clone
+221282515,ops bug_perf combat,bug_perf
+220843449,clone,clone
+220964441,combat ip_story,combat
+220847218,bug_perf,bug_perf
+224026015,no_info,no_info
+221009343,bm,bm
+242694411,content,content
+221079315,bug_perf,bug_perf
+225994752,combat bm ip_story,bm
+222856636,bug_perf,bug_perf
+222888676,clone bug_perf content balance bm,balance
+221989019,bug_perf,bug_perf
+220834724,launch,launch
+220851421,bug_perf,bug_perf
+220863625,content combat ip_story bug_perf,content
+221442140,content,content
+220916854,no_info,no_info
+221063701,ops bm,bm
+220940174,launch,launch
+220871189,bug_perf,bug_perf
+230756173,bug_perf,bug_perf
+220859506,bug_perf launch,bug_perf
+220840332,clone content,clone
+223135786,bug_perf ops,ops
+220844586,ops bug_perf,ops
+220914928,censor graphics content combat bug_perf bm,censor
+222094154,clone,clone
+225324096,bug_perf ops,bug_perf
+238316491,bug_perf,bug_perf
+225433255,bug_perf content ip_story,bug_perf
+223862692,bm balance content grind ops bug_perf,balance
+220870759,grind clone,grind
+222919112,content bug_perf,content
+220970508,no_info,no_info
+222168610,ip_story,ip_story
+220839642,graphics bug_perf combat ux,graphics
+220881401,bug_perf,bug_perf
+220945381,bug_perf bm ops censor,bm
+221482509,bug_perf grind,bug_perf
+220840299,launch,launch
+231933212,bug_perf,bug_perf
+221082730,bm balance,bm
+221386335,bug_perf clone ux combat,bug_perf
+220852699,no_info,no_info
+221064475,bm bug_perf combat,bm
+221054885,bug_perf launch,launch
+220913529,launch,launch
+227240933,bm ops,bm
+221539448,ip_story,ip_story
+227462526,balance bm graphics grind,bm
+220849878,bug_perf combat clone ops,clone
+226348217,clone content grind bm bug_perf balance,clone
+220861809,censor,censor
+238779647,bm content ops,bm
+221242098,bm,bm
+221046213,bug_perf combat ux,bug_perf
+227699552,grind bug_perf bm,grind
+239718605,clone,clone
+225926670,no_info,no_info
+221366154,no_info,no_info
+221557699,clone combat content,clone
+220886434,bm,bm
+221889817,launch,launch
+220950431,bug_perf,bug_perf
+221563497,launch ux,launch
+222097094,bug_perf,bug_perf
+220888389,bug_perf ip_story bm,bm
+220859574,bug_perf ip_story content clone,bug_perf
+220902479,content grind bm graphics bug_perf ux,content
+221644387,launch bug_perf ip_story,launch
+220838636,bug_perf,bug_perf
+221168316,launch combat,launch
+220877937,clone,clone
+220872707,censor ip_story bug_perf,censor
+221337881,bug_perf ops,ops
+220904194,clone,clone
+226233452,clone bm,bm
+232111296,launch bug_perf ops bm balance grind content,bm
+220890283,launch,launch
+220837307,launch,launch
+220972145,no_info,no_info
+220913798,graphics combat clone content ip_story,graphics
+229153330,bug_perf,bug_perf
+221756001,clone content,content
+221165831,no_info,no_info
+232556191,clone,clone
+220837649,launch ux bug_perf combat bm,launch
+220952399,bm clone,bm
+220852016,combat graphics clone,combat
+220850183,combat clone,combat
+221069167,bug_perf,bug_perf
+221109256,ip_story clone,ip_story
+223908819,clone grind,grind
+221795437,bug_perf,bug_perf
+224635949,bm clone,bm
+221426153,bm,bm
+220880435,bug_perf,bug_perf
+234655945,clone bm,bm
+223570854,clone graphics combat,clone
+220895057,bug_perf censor,censor
+243538957,bug_perf,bug_perf
+221927032,no_info,no_info
+220918529,grind,grind
+220905503,content ux,content
+222838904,launch,launch
+234683124,bm content balance,bm
+221458417,bug_perf clone,bug_perf
+220970512,launch bug_perf,launch
+234694883,other,other
+223275568,no_info,no_info
+231195566,no_info,no_info
+220864843,clone ip_story,ip_story
+223528660,ops balance bm,balance
+220837314,bug_perf combat ux,bug_perf
+221240802,no_info,no_info
+229718797,content,content
+221072229,bug_perf,bug_perf
+221006667,launch,launch
+220874160,clone bug_perf content,bug_perf
+234384878,ops content,ops
+220858612,clone combat ip_story,clone
+227233433,no_info,no_info
+220894099,bug_perf,bug_perf
+221250315,no_info,no_info
+220869458,clone,clone
+238769795,bm balance grind,bm
+227994246,bm,bm
+221557975,bug_perf launch ops,launch
+220834357,launch,launch
+220833009,other clone,other
+220921797,launch clone,launch
+221050178,combat graphics content,combat
+220860545,bug_perf,bug_perf
+224901693,bug_perf,bug_perf
+221132581,no_info,no_info
+225424464,bug_perf bm ip_story content ops grind,bug_perf
+220840425,bug_perf combat bm balance,bug_perf
+220867463,bm,bm
+223602838,launch,launch
+221203058,bug_perf grind combat balance ux bm,bug_perf
+221890398,bug_perf,bug_perf
+221145930,balance,balance
+224151153,clone content balance,content
+221345732,bug_perf,bug_perf
+221020198,bug_perf combat content,bug_perf
+221951557,bug_perf bm balance,bug_perf
+220945832,no_info,no_info
+235660595,bm ops bug_perf launch,bm
+220873982,no_info,no_info
+221513258,launch,launch
+237366750,bm content grind,bm
+221294143,bug_perf,bug_perf
+221471401,clone,clone
+233978899,bm,bm
+222149050,bm grind,bm
+221244367,launch bug_perf,bug_perf
+227418289,bug_perf launch ops content bm,bug_perf
+220844518,combat graphics ip_story content,graphics
+220971831,launch,launch
+221182075,ux grind ip_story bm,grind
+221251500,bug_perf balance content,balance
+227609557,no_info,no_info
+220846922,bug_perf bm clone other,bm
+222212837,no_info,no_info
+239404705,bm,bm
+235158536,ops,ops
+220966069,bm,bm
+230979737,bug_perf,bug_perf
+221279892,bug_perf clone,bug_perf
+220947778,bm clone,bm
+220987073,ops grind,ops
+234403675,no_info,no_info
+220976599,bug_perf,bug_perf
+220962412,bug_perf bm,bug_perf
+227902089,ops balance,balance
+232366117,bm content balance,bm
+221838135,bug_perf,bug_perf
+222718290,grind ux bug_perf ip_story,bug_perf
+235771106,ops content,ops
+220919998,bug_perf,bug_perf
+222379777,ops bug_perf,bug_perf
+220986722,bug_perf,bug_perf
+227421762,no_info,no_info
+222257427,launch,launch
+221502981,combat,combat
+221045109,bug_perf combat,bug_perf
+224252096,clone,clone
+221153900,bug_perf grind content,grind
+220922921,combat content,combat
+220898994,bug_perf,bug_perf
+220919186,ux content bm,ux
+221002758,bug_perf combat content bm ip_story,bug_perf
+223424619,launch,launch
+221065166,bug_perf,bug_perf
+220850809,balance content,balance
+221042237,bug_perf,bug_perf
+222383886,bug_perf ops,bug_perf
+220853859,bm,bm
+220985042,bug_perf,bug_perf
+222067975,no_info,no_info
+221838388,no_info,no_info
+221406261,bug_perf combat launch clone graphics,bug_perf
+220871801,launch,launch
+221059324,launch,launch
+220972306,launch ip_story,launch
+221003939,clone combat,clone
+220867642,clone bug_perf combat bm ip_story,clone
+224316484,no_info,no_info
+225284416,no_info,no_info
+220850467,bug_perf censor,bug_perf
+220870249,censor,censor
+221054851,bm,bm
+220843007,clone combat graphics bug_perf,clone
+220873807,bm bug_perf,bm
+220992316,no_info,no_info
+230840870,no_info,no_info
+220919325,bug_perf combat,bug_perf
+222215456,bug_perf,bug_perf
+220895728,content bug_perf censor,censor
+224318737,bug_perf,bug_perf
+220904372,bug_perf ops,bug_perf
+221912969,bug_perf,bug_perf
+220911088,clone,clone
+221818084,ux,ux
+220925981,launch bug_perf balance bm combat grind clone censor,launch
+220863166,launch,launch
+227783963,balance bug_perf grind ops,balance
+220922574,clone bm,clone
+225355844,bm bug_perf,bm
+222294518,ops,ops
+224775660,ux,ux
+222492818,bug_perf bm,bug_perf
+220870316,bug_perf,bug_perf
+220962871,clone bug_perf combat,bug_perf
+240801476,bm other,bm
+220964095,bm combat,bm
+221409991,bug_perf,bug_perf
+227292775,content grind,content
+221018345,grind ux,grind
+221182293,combat bug_perf,combat
+220873415,censor bug_perf,censor
+220880453,combat balance grind graphics bug_perf,combat
+220988114,content combat,content
+223724735,bug_perf,bug_perf
+223954656,bug_perf l10n combat ux ip_story,bug_perf
+241986923,no_info,no_info
+221674967,no_info,no_info
+220843794,ux bug_perf bm,ux
+221875663,combat grind balance,combat
+221302755,clone,clone
+221706252,grind,grind
+220841519,launch bug_perf l10n combat content ip_story graphics clone,launch
+221656853,bug_perf bm grind,bug_perf
+220900535,content bm ux balance,bm
+237722878,bug_perf l10n grind content,bug_perf
+221264027,combat,combat
+220891799,clone,clone
+221949336,bug_perf,bug_perf
+220836867,clone bm,bm
+222517993,bm,bm
+222316716,bug_perf,bug_perf
+220842817,bug_perf bm,bm
+220836332,clone,clone
+220941250,bug_perf launch,launch
+220960215,bug_perf bm ip_story,bug_perf
+238038340,bm,bm
+221441253,bug_perf,bug_perf
+221708187,ux ip_story,ux
+220871956,combat,combat
+223675806,ip_story bug_perf,bug_perf
+220835872,bug_perf l10n,bug_perf
+223912123,launch,launch
+221104929,l10n combat clone,l10n
+222129109,clone combat bug_perf balance grind,bug_perf
+220887729,combat,combat
+221030761,content,content
+221130048,censor,censor
+220888747,launch bug_perf,launch
+222352923,bug_perf,bug_perf
+235855380,bug_perf,bug_perf
+220876480,combat bug_perf,combat
+220842455,no_info,no_info
+220986309,bug_perf,bug_perf
+220953726,censor bug_perf grind bm,censor
+220898033,bug_perf ops,bug_perf
+228173631,bug_perf ops,bug_perf
+222150520,bug_perf,bug_perf
+222436279,clone ip_story,clone
+221600931,no_info,no_info
+220848052,bm,bm
+220984026,no_info,no_info
+227383595,ip_story,ip_story
+220861576,combat ip_story clone graphics bug_perf,combat
+221164904,bug_perf bm combat,bm
+220984203,bug_perf,bug_perf
+221298931,ops,ops
+222666367,grind ux bug_perf balance l10n other,grind
+241522923,content bm grind,bm
+230917599,no_info,no_info
+221170174,content combat ux bug_perf,combat
+224222865,bug_perf bm,bm
+221024265,clone,clone
+222421259,bm,bm
+221224774,ip_story,ip_story
+220887697,clone bm content,clone
+221356557,bug_perf,bug_perf
+224979079,bm,bm
+223141703,grind bm,bm
+220836148,clone bm,clone
+221017833,bug_perf,bug_perf
+221197913,bug_perf launch,launch
+220945624,bm bug_perf,bm
+221254986,launch,launch
+221769494,combat,combat
+221842690,bug_perf,bug_perf
+222242785,ops clone bug_perf,clone
+226550088,launch bug_perf,launch
+220841334,bm combat,bm
+223021451,content bm bug_perf combat balance,bm
+222664750,bm clone bug_perf,clone
+228831316,bug_perf content bm ip_story,bm
+222186147,bug_perf bm,bug_perf
+222930760,bug_perf balance combat,bug_perf
+221020039,ux graphics,ux
+233739542,bug_perf bm,bug_perf
+221092871,bug_perf,bug_perf
+221090968,bug_perf bm,bug_perf
+221647703,launch,launch
+220952219,graphics content combat bm,bm
+221436990,bug_perf,bug_perf
+227159973,ops,ops
+220975761,bug_perf,bug_perf
+220918797,bug_perf,bug_perf
+220946926,bug_perf combat,combat
+220949826,bug_perf ops,bug_perf
+223272090,bm launch,bm
+221602687,content,content
+221079869,bug_perf,bug_perf
+220841547,clone,clone
+225392418,bm,bm
+221720319,bug_perf,bug_perf
+220872194,bug_perf combat bm,bm
+226487343,combat bm balance grind,bm
+220890843,censor,censor
+221654207,no_info,no_info
+221119414,combat,combat
+220848308,bug_perf balance,bug_perf
+228436427,grind bm ops combat content clone ux balance,grind
+221181822,balance combat grind ux bm,balance
+220966364,no_info,no_info
+220839488,ip_story,ip_story
+221581500,bm content bug_perf combat ip_story ops,ops
+223993549,content ip_story,ip_story
+220895216,combat,combat
+220910443,bm ip_story bug_perf,bm
+220985250,combat bm,combat
+220841653,bug_perf clone ux ip_story,bug_perf
+222032636,launch,launch
+220899929,bug_perf,bug_perf
+220906850,bug_perf content clone ip_story,bug_perf
+220958649,combat bm,combat
+228258732,ip_story graphics bug_perf content,ip_story
+221210427,ux launch,ux
+221340113,bug_perf,bug_perf
+225309152,bug_perf,bug_perf
+235300608,clone bm bug_perf content grind ops,bm
+222443250,clone,clone
+220904979,launch,launch
+220903178,no_info,no_info
+221795423,bm,bm
+227294187,ip_story,ip_story
+220899725,bug_perf,bug_perf
+224658400,bug_perf balance grind,bug_perf
+220926829,clone bm,bm
+222008802,bug_perf graphics bm combat ip_story ux,bug_perf
+221251394,combat,combat
+223671922,bug_perf balance content,bug_perf
+220890418,bug_perf,bug_perf
+221846385,clone bug_perf ops,bug_perf
+224245582,bug_perf,bug_perf
+221552198,bug_perf combat ux ip_story,combat
+222139941,balance bm ux,balance
+220947743,clone,clone
+221817944,bug_perf,bug_perf
+220839829,clone combat,combat
+220837287,ux,ux
+225308522,bug_perf combat,bug_perf
+220852841,no_info,no_info
+221438007,content launch,launch
+221486893,no_info,no_info
+221870133,bug_perf,bug_perf
+233222641,ux,ux
+220862320,clone l10n,clone
+220888932,bug_perf,bug_perf
+221071554,bug_perf,bug_perf
+222886592,no_info,no_info
+220886638,bm,bm
+221254196,clone,clone
+221115689,content,content
+223425230,clone,clone
+220973512,launch,launch
+226548104,bug_perf grind graphics content bm balance,balance
+220839939,launch,launch
+221018883,bug_perf,bug_perf
+221585993,clone grind content,grind
+220947081,combat,combat
+220892681,no_info,no_info
+221076861,bug_perf ip_story balance grind ux combat,balance
+220861770,clone graphics bm,clone
+220850077,bug_perf clone,clone
+221821538,no_info,no_info
+221259284,no_info,no_info
+220841283,launch,launch
+220972918,launch bug_perf,launch
+223681374,bug_perf combat,bug_perf
+224405095,grind bm,bm
+220850743,bug_perf,bug_perf
+220844725,bug_perf,bug_perf
+220918566,launch,launch
+223757835,grind ops balance clone bm other,grind
+220840765,launch,launch
+221141472,bug_perf,bug_perf
+220836276,bug_perf,bug_perf
+220959917,clone bm,bm
+221104037,no_info,no_info
+221358534,no_info,no_info
+221259628,grind bm balance content,grind
+230596003,bug_perf ops,bug_perf
+222505752,bm content,content
+222231664,content grind combat bug_perf bm,content
+221326134,bug_perf bm,bug_perf
+220864907,bm ops clone,bm
+220887997,no_info,no_info
+221360229,launch ops,launch
+220905073,no_info,no_info
+221061236,bm content combat grind bug_perf censor,grind
+220854900,no_info,no_info
+220979374,balance clone,clone
+220880373,clone,clone
+220979980,combat grind,combat
+220843271,launch,launch
+221249942,combat bug_perf,combat
+224975119,no_info,no_info
+221703230,bm,bm
+220954488,clone bug_perf,clone
+221142164,bug_perf,bug_perf
+222554844,bug_perf ux content bm balance,bm
+220874347,clone combat bug_perf ux graphics content,bug_perf
+222850616,bug_perf,bug_perf
+221401859,launch,launch
+220879605,combat clone,clone
+243457773,balance ops,balance
+222930903,balance ops bug_perf,balance
+220905791,bug_perf,bug_perf
+221245022,graphics content bug_perf,content
+221326193,no_info,no_info
+220866557,clone bug_perf,bug_perf
+221874594,clone combat ip_story content bug_perf bm,clone
+232222562,combat bug_perf bm content clone,combat
+221017066,ops clone combat bm,ops
+221795096,bug_perf,bug_perf
+223226024,clone bug_perf,bug_perf
+239931987,launch,launch
+220844177,bug_perf,bug_perf
+224102099,launch,launch
+222300643,bug_perf bm,bm
+220955766,clone bm,bm
+220844963,content combat ux,combat
+220867855,bug_perf combat graphics,combat
+230237696,combat bug_perf ops,combat
+225658315,bm,bm
+220907377,bug_perf bm,bug_perf
+221690392,bug_perf,bug_perf
+220908321,balance ip_story combat grind clone,balance
+220853170,bug_perf,bug_perf
+221172489,bug_perf,bug_perf
+220874706,no_info,no_info
+236384041,bug_perf,bug_perf
+221346445,bug_perf graphics,bug_perf
+221224455,no_info,no_info
+239334987,bug_perf,bug_perf
+220843114,l10n combat,l10n
+228880343,ip_story combat,combat
+220999597,bug_perf,bug_perf
+220857868,graphics combat bm,combat
+220871477,clone content ip_story,clone
+220844190,bm,bm
+223130208,clone,clone
+222847573,clone,clone
+224667592,clone combat grind balance bug_perf,clone
+222655947,bm,bm
+225113826,bug_perf ops,bug_perf
+220925471,l10n bug_perf,l10n
+222080820,ip_story ux grind bm,bm
+220960191,content,content
+221083783,combat content,combat
+220852192,bm bug_perf,bm
+220867539,launch,launch
+222834123,bug_perf balance bm ops l10n,ops
+221046650,bug_perf,bug_perf
+220891740,bug_perf combat,bug_perf
+221666563,ux,ux
+220950418,clone bug_perf combat ux ip_story bm,clone
+221543537,balance,balance
+220865052,launch,launch
+220833937,launch,launch
+241424487,no_info,no_info
+230210692,bug_perf launch combat,launch
+220836089,launch,launch
+229342046,no_info,no_info
+221545929,content bm grind ux,bm
+221024299,no_info,no_info
+221095444,bm bug_perf ux,bug_perf
+221016503,no_info,no_info
+220924653,ops,ops
+220909982,bug_perf launch,bug_perf
+220955122,ops launch,launch
+221034159,clone bug_perf bm grind,bm
+221360852,bm ops,bm
+234787495,bug_perf balance bm,bm
+223192791,clone,clone
+221157506,bug_perf,bug_perf
+221319960,bm balance ip_story content grind,bm
+221005939,no_info,no_info
+225266100,clone,clone
+221203151,no_info,no_info
+220982704,ux balance,ux
+221740961,grind,grind
+221535344,ip_story,ip_story
+221073787,bug_perf,bug_perf
+224274392,clone ip_story,clone
+221360868,clone ux combat,combat
+221434085,launch,launch
+220851164,bug_perf ip_story,bug_perf
+222442872,clone,clone
+222439739,bug_perf,bug_perf
+221891569,bug_perf,bug_perf
+220851078,bug_perf combat ux graphics,graphics
+222708456,combat,combat
+221437991,balance combat,balance
+220874229,bug_perf ops content balance bm,bug_perf
+221053223,bug_perf,bug_perf
+220849945,clone,clone
+227156805,bug_perf,bug_perf
+228773078,no_info,no_info
+220837650,combat,combat
+221214230,bug_perf,bug_perf
+220868834,bm,bm
+228790612,clone balance ip_story bm grind content,clone
+222396844,grind content,grind
+233091627,bm,bm
+220867232,no_info,no_info
+221240843,bug_perf balance,balance
+220882168,ip_story clone bm,ip_story
+221663870,no_info,no_info
+220978637,clone,clone
+221636232,censor combat,censor
+220869759,bug_perf,bug_perf
+220988446,censor,censor
+221605551,bug_perf,bug_perf
+220919518,clone,clone
+232620658,bug_perf,bug_perf
+220863342,l10n bm ux,bm
+223773706,no_info,no_info
+221336399,content,content
+222223780,launch,launch
+220835987,ip_story,ip_story
+220986942,no_info,no_info
+220889407,combat ip_story,combat
+220911693,no_info,no_info
+224754402,no_info,no_info
+221273626,bug_perf bm,bug_perf
+220867973,no_info,no_info
+220844540,no_info,no_info
+222227943,bug_perf,bug_perf
+226091319,bug_perf graphics,bug_perf
+220983440,combat balance content bug_perf,combat
+225674763,launch,launch
+222269321,launch bug_perf,launch
+234370710,ux,ux
+221415078,bug_perf,bug_perf
+221448862,bug_perf,bug_perf
+233695527,no_info,no_info
+220839280,bm ip_story,bm
+220998149,launch,launch
+220946371,bug_perf,bug_perf
+220974909,launch ip_story bug_perf,launch
+221816183,bug_perf,bug_perf
+222451693,launch clone content,launch
+227201379,bug_perf,bug_perf
+220835542,launch ux bug_perf,launch
+227625744,bm,bm
+220854454,bug_perf,bug_perf
+234673726,clone combat bm,clone
+220970006,no_info,no_info
+220881894,bug_perf bm,bug_perf
+225924518,ip_story bm bug_perf ux balance combat grind,bm
+221043378,bug_perf content,bug_perf
+221465539,bm,bm
+222832630,no_info,no_info
+221749781,combat censor bm ip_story bug_perf ux,combat
+221209635,clone bug_perf,bug_perf
+222132062,bug_perf balance grind combat bm,bug_perf
+220848453,launch,launch
+225311653,bug_perf graphics,bug_perf
+221551689,bug_perf ux ip_story clone,clone
+221752678,launch,launch
+222554335,bug_perf,bug_perf
+221080228,balance,balance
+220908832,combat ux content bm,combat
+223049248,censor,censor
+221081998,bug_perf balance grind,bug_perf
+221912715,bug_perf,bug_perf
+222967101,clone,clone
+222514047,clone content,clone
+220883749,no_info,no_info
+221027407,no_info,no_info
+220913198,no_info,no_info
+220921653,clone bm,bm
+230157866,no_info,no_info
+220900543,ip_story,ip_story
+225518337,combat content bm l10n,bm
+220963050,balance,balance
+220966984,bug_perf combat clone,clone
+220875348,no_info,no_info
+222034548,bug_perf ops,bug_perf
+220875231,combat bug_perf ux balance bm grind ip_story,bm
+220842558,combat bug_perf,bug_perf
+225036165,bug_perf,bug_perf
+223757618,content grind,content
+220848316,bug_perf clone,bug_perf
+220960339,bm,bm
+220852891,bug_perf,bug_perf
+222799796,bm grind ops balance bug_perf,bm
+220853313,graphics content,graphics
+240647955,content balance,balance
+221183367,no_info,no_info
+225704776,bug_perf bm,bug_perf
+222002303,bug_perf ops content,content
+220857500,combat ux,combat
+230591357,bm balance,bm
+220881903,combat graphics,combat
+220859759,clone ip_story,clone
+220871139,ops clone l10n bm grind,clone
+227565918,bm balance,bm
+222027848,launch,launch
+221074344,bug_perf,bug_perf
+220899241,launch,launch
+221595845,combat bug_perf,combat
+221606123,no_info,no_info
+221620073,no_info,no_info
+220859374,no_info,no_info
+221441567,no_info,no_info
+220897033,clone,clone
+220841866,censor,censor
+220926638,bug_perf,bug_perf
+220883550,no_info,no_info
+220963749,bug_perf,bug_perf
+221039531,bug_perf ops,bug_perf
+221581960,bug_perf,bug_perf
+220881981,ip_story combat bug_perf,ip_story
+233791391,clone,clone
+233640260,bug_perf ux balance,bug_perf
+233736346,bug_perf,bug_perf
+233789182,grind bug_perf bm,bm
+233795696,bm balance ip_story combat ux,combat
+233882950,no_info,no_info
+233858511,no_info,no_info
+233822748,other,other
+233695156,grind bm combat content,grind
+233801986,bm,bm
+233982901,no_info,no_info
+234036022,l10n,l10n
+233894485,other,other
+233903185,balance,balance
+234108011,no_info,no_info
+234104402,bug_perf content,bug_perf
+234148293,bm,bm
+234111873,clone,clone
+234089586,bm ip_story,bm
+234192913,l10n,l10n
+234196352,bm balance bug_perf,balance
+234078919,clone balance bm other,bm
+234204624,grind ip_story,grind
+234205021,bug_perf,bug_perf
+234226957,no_info,no_info
+234197805,bug_perf bm,bm
+234270755,bm,bm
+234308120,bm,bm
+234283322,bm,bm
+234311868,bug_perf bm,bug_perf
+234315947,no_info,no_info
+234254363,bug_perf content grind,bug_perf
+234270130,bug_perf,bug_perf
+234376071,bm content,bm
+234390495,bm content grind ops,bm
+234449461,bm,bm
+234394067,ops balance bm,ops
+234389888,ops other content bm balance ux,ops
+234480102,bm graphics content bug_perf ip_story,bm
+234481586,content ops bm,ops
+234576613,bm,bm
+234492103,l10n,l10n
+234677104,bug_perf bm,bug_perf
+234702506,launch,launch
+234804534,other,other
+234808209,other,other
+234902295,bm,bm
+234874028,grind balance bug_perf,grind
+234853791,ops,ops
+234965768,ops bug_perf bm,ops
+235024462,no_info,no_info
+234962926,bm ops,bm
+234526843,content ops bm balance bug_perf grind,content
+235002784,clone,clone
+235025911,no_info,no_info
+234831359,content bm ops ip_story balance combat,balance
+235112777,launch content,launch
+235292158,no_info,no_info
+235182772,bm,bm
+235296279,bm,bm
+235331289,no_info,no_info
+235315833,bug_perf ops,bug_perf
+235313951,ops balance bm,ops
+235222175,ip_story ux content bm,ux
+235132873,bm content ops,bm
+235353833,no_info,no_info
+235355713,bug_perf,bug_perf
+235409956,no_info,no_info
+235423171,bug_perf bm ops,bug_perf
+235333537,content bm ops,ops
+235502181,ops bm,bm
+235521265,bug_perf,bug_perf
+235446683,bug_perf,bug_perf
+235532599,combat,combat
+235546132,bug_perf content ops bm,content
+235711538,balance,balance
+235458389,grind,grind
+235747825,ip_story clone,ip_story
+235689682,launch,launch
+235773521,combat,combat
+235853724,ux,ux
+236099233,no_info,no_info
+235923005,bm,bm
+235819786,bug_perf,bug_perf
+235916284,no_info,no_info
+236099268,no_info,no_info
+236173496,no_info,no_info
+236544913,no_info,no_info
+236656428,bm grind,grind
+236520536,content,content
+236668223,no_info,no_info
+236818163,no_info,no_info
+236879000,bug_perf,bug_perf
+237152760,no_info,no_info
+236227238,content bm bug_perf combat grind,bm
+236914661,launch,launch
+237217563,bug_perf,bug_perf
+237185972,ops bm,ops
+237220146,bug_perf bm,bug_perf
+237248108,bug_perf content,bug_perf
+237437203,no_info,no_info
+237423751,launch,launch
+237568434,bm,bm
+237223984,bm grind content ops,grind
+237853777,no_info,no_info
+237972101,combat content,combat
+237833063,launch,launch
+238059035,content bm grind bug_perf ops,content
+238023345,bm,bm
+238144711,launch,launch
+238154233,ux,ux
+238595798,no_info,no_info
+238096164,no_info,no_info
+238373009,launch,launch
+238653885,no_info,no_info
+238107398,bm grind,bm
+239007080,bug_perf launch,bug_perf
+239189125,no_info,no_info
+239049713,bm,bm
+238176982,combat balance content bm,combat
+239149756,bug_perf ops,bug_perf
+239344419,ops bug_perf balance bm,bug_perf
+239828574,content,content
+240645046,balance,balance
+240175898,launch,launch
+240109626,content bm bug_perf,bm
+239371789,bug_perf combat ip_story balance grind,bug_perf
+240810191,clone,clone
+240771825,clone,clone
+240736696,launch,launch
+240836951,clone,clone
+240665100,l10n ux bug_perf combat balance other,ux
+240842992,bug_perf,bug_perf
+240821640,bug_perf,bug_perf
+241114432,no_info,no_info
+240890637,no_info,no_info
+241120023,no_info,no_info
+240966488,graphics,graphics
+241216897,bug_perf,bug_perf
+241056705,no_info,no_info
+241351580,no_info,no_info
+241237881,no_info,no_info
+241327549,no_info,no_info
+241464720,no_info,no_info
+241353073,l10n,l10n
+241279561,bug_perf combat clone,bug_perf
+241482810,no_info,no_info
+241497547,no_info,no_info
+241578183,no_info,no_info
+241752576,no_info,no_info
+241673010,bug_perf,bug_perf
+241565014,bm grind ops,bm
+241757960,content,content
+241772216,launch,launch
+241625348,no_info,no_info
+241789921,launch,launch
+241817862,no_info,no_info
+241802421,grind,grind
+241877206,no_info,no_info
+242010773,bug_perf,bug_perf
+241836942,clone,clone
+241923547,no_info,no_info
+242053038,no_info,no_info
+242083011,no_info,no_info
+241833428,launch,launch
+242118853,bm,bm
+242174232,no_info,no_info
+242128255,no_info,no_info
+242279598,ip_story,ip_story
+242460622,no_info,no_info
+242100253,ux content,ux
+242276761,no_info,no_info
+242491914,no_info,no_info
+242599184,bug_perf,bug_perf
+242650886,no_info,no_info
+242481699,no_info,no_info
+242770027,clone,clone
+243220560,bm,bm
+242808734,bug_perf,bug_perf
+243138064,no_info,no_info
+242691798,ux bug_perf,bug_perf
+243187846,ops,ops
+243509661,bug_perf bm,bug_perf
+243502684,bug_perf,bug_perf
+243336879,bug_perf,bug_perf
+243518180,no_info,no_info
+243546866,bug_perf,bug_perf
+243516356,ux bug_perf,ux

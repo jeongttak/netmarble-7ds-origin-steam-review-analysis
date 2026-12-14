@@ -6,12 +6,13 @@
 > 완료 (2026-12-12). 한 장 요약: [`report.md`](report.md) · 전체 수치: [`results_summary.md`](results_summary.md)
 
 ## 주요 결과
-- **러시아어권 비추천의 46.5%는 접속·실행 불가** (다른 언어 3~6%). 게임보다 지역 서비스 문제. 최근(2.0 이후)엔 줄었지만 남아 있음.
-- **불만은 출시 2주의 기술 문제(버그 32.6%)에서 이후 과금·밸런스·콘텐츠로 이동** (밸런스 2.3 → 7.9%, 콘텐츠 3.8 → 8.1%). 2.0 이후 과금은 25.5%로 1위.
-- **비추천의 55.2%가 플레이 5시간 안에** 나오며, 이때 '원신 닮음' 불만이 17.6% (50시간 이상은 0.8%). 최근엔 튜토리얼 진행 불가 버그(공식 Known Issues 미해결)도 초반 이탈 원인.
-- AI 분류와 사람 정답의 일치율: 기준 수정 전 76.0% → 수정 후 80.0% (기준 수정에 쓰지 않은 새 50건). 이후 사용자가 핵심 불만 규칙을 직접 정하고, 판정을 Claude API 고정 지시문으로 바꿈(새 50건 82.0%, 두 번 돌려도 핵심 불만 94% 같음).
+지표는 **불만 언급률**(이유 있는 비추천 리뷰 중 그 불만을 언급한 비율, 여러 개면 모두 셈).
+- **러시아어권 비추천의 50.0%가 접속·실행 불가를 언급** (다른 언어 5~6%). 게임보다 지역 서비스 문제. 최근(2.0 이후)엔 줄었지만 남아 있음.
+- **버그 불만은 출시 뒤에도 남고(46.8 → 43.5%), 과금·파밍·밸런스·운영 불만이 쌓임** (과금 21.7 → 38.1%, 밸런스 6.2 → 19.1%, 운영 5.7 → 15.7%). 2.0 이후 과금은 42.3%로 1위.
+- **비추천의 55.2%가 플레이 5시간 안에** 나오며, 이때 '원신 닮음' 언급이 27.6% (50시간 이상은 9.9%). 최근엔 튜토리얼 진행 불가 버그(공식 Known Issues 미해결)도 초반 이탈 원인.
+- AI 분류: 처음엔 '핵심 불만 1개'를 골랐으나(새 50건 일치 76 → 82%), 불일치 대부분이 우선순위 판단 차이라 '나온 불만 전부'로 바꿈. Claude API 고정 지시문으로 분류하고, 사람이 붙인 불만의 94.3%를 찾음(새 50건). 사람이 같은 기준으로 다시 판정하는 검증 진행 중.
 
-![언어별 불만 비중](charts/02_complaint_share_by_language.png)
+![언어별 불만 언급률](charts/02_complaint_share_by_language.png)
 
 ## 핵심 질문
 1. 언어(국가)별로 유저가 불만을 느끼는 지점이 다른가?
@@ -30,9 +31,9 @@
 |---|---|---|
 | 1. 수집 | 공식 API, cursor 방식으로 전체 리뷰 수집 | `scripts/01_collect.py` |
 | 2. 정제·샘플링 | 분석 언어 5개(영어, 브라질 포르투갈어, 러시아어, 스페인어, 중국어 간체), 비추천 리뷰에서 언어별 200건 층화 샘플 | `scripts/02_sample.py` |
-| 3. AI 분류 | 원문 기준으로 불만 유형 분류(주 유형 1 + 부가 유형 최대 2). 13개(v0) → 검증 후 16개(v2) → 핵심 불만 규칙 변경(v3) → Claude API 고정 지시문으로 최종 분류 | `docs/taxonomy_v0.md`, `docs/taxonomy_v2.md`, `docs/taxonomy_v3.md`, `prompts/classify_v1.md`, `scripts/09_llm_classify.py`, `scripts/10_eval_llm.py` |
+| 3. AI 분류 | 원문 기준으로 불만 유형 분류(처음엔 주 유형 1 + 부가 최대 2, 최종은 나온 불만 전부). 13개(v0) → 검증 후 16개(v2) → 핵심 불만 규칙 변경(v3) → Claude API 고정 지시문 → '나온 불만 전부'로 바꿔 언급률로 분석 | `docs/taxonomy_v0.md`, `docs/taxonomy_v2.md`, `docs/taxonomy_v3.md`, `prompts/classify_v2.md`, `scripts/09_llm_classify.py`, `scripts/10_eval_llm.py` |
 | 4. 검증 | 무작위 100건에 사람이 정답을 매겨 오류 패턴을 찾고 기준 수정 → 새 50건으로 수정 전후 정확도 비교 | `scripts/03_evaluate.py`, `docs/labeling_guide.md` |
-| 5. 분석 | 언어별·시기별·플레이 시간별 불만 비중, 주간 추천 비율과 공식 업데이트 날짜 | `scripts/05_analyze.py`, `scripts/06_charts.py`, `results/`, `charts/` |
+| 5. 분석 | 언어별·시기별·플레이 시간별 불만 언급률, 주간 추천 비율과 공식 업데이트 날짜 | `scripts/05_analyze.py`, `scripts/06_charts.py`, `results/`, `charts/` |
 | 6. 정리 | 인사이트 3개 + 사업PM 관점 개선안 | `report.md`, `results_summary.md` |
 
 작업 과정과 판단 근거는 [`docs/worklog.md`](docs/worklog.md)에 날짜별로 기록합니다.
@@ -45,7 +46,7 @@ python scripts/02_sample.py               # data/sample_neg_1000.csv
 # (AI 분류 결과 data/sample_neg_1000_labeled_v2.csv가 있을 때)
 python scripts/07_recent_check.py         # 2.0 이후 비추천 241건 (v3 규칙 적용)
 python scripts/08_apply_v3.py             # v3 라벨: data/sample_neg_1000_labeled_v3.csv
-python scripts/09_llm_classify.py sample   # Claude API 분류 (.env에 ANTHROPIC_API_KEY 필요). recent / first / holdout / new50 도 같음
+python scripts/09_llm_classify.py sample   # Claude API 분류, 나온 불만 전부 (.env에 ANTHROPIC_API_KEY 필요). recent / first / holdout / new50 도 같음
 python scripts/12_apply_api.py            # API 라벨 → 분석용 CSV (05·07은 기본으로 이 라벨을 씀, VER=v3로 바꿀 수 있음)
 python scripts/05_analyze.py              # results/*.csv
 python scripts/06_charts.py               # charts/*.png

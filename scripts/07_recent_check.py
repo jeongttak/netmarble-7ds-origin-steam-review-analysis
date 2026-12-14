@@ -39,6 +39,13 @@ n = {"all": (rec.label_primary != "no_info").sum(), "excl_11/23-30": (rec[~spike
      "russian": (rec[rec.language == "russian"].label_primary != "no_info").sum(),
      "lt5h": (rec[rec.playtime_at_review_min < 300].label_primary != "no_info").sum(), "50h+": (rec[rec.playtime_at_review_min >= 3000].label_primary != "no_info").sum()}
 out.to_csv("results/recent_complaint_share_since_2_0.csv", encoding="utf-8-sig")
+# MAIN METRIC: mention rate (every complaint mentioned, no ranking), compared with the launch 2 weeks in the same 5 languages (sample, weighted by real negatives)
+def mn(d):
+    d = d[d.label_primary != "no_info"]; labs = (d.label_primary + " " + d.label_secondary.fillna("")).str.split()
+    return (labs.explode().value_counts() / len(d) * 100).round(1)
+groups = {"all": rec, "excl_11/23-30": rec[~spike], "russian": rec[rec.language == "russian"], "lt5h": rec[rec.playtime_at_review_min < 300], "50h+": rec[rec.playtime_at_review_min >= 3000]}
+mout = pd.concat({k: mn(v) for k, v in groups.items()}, axis=1).fillna(0)
+mout.to_csv("results/recent_mention_since_2_0.csv", encoding="utf-8-sig"); print("[MENTION since 2.0]\n", mout.sort_values("all", ascending=False).to_string())
 pd.Series(n).to_csv("results/recent_complaint_n_since_2_0.csv", encoding="utf-8-sig")
 print("no_info:", (rec.label_primary == "no_info").sum(), "/", len(rec)); print(n); print(out.sort_values("all", ascending=False).to_string())
 print("neg <5h share (5 langs since 2.0):", round((rec.playtime_at_review_min < 300).mean(), 3))

@@ -48,10 +48,26 @@ a_all = share(s, ["language"]); a_after = share(s[s.period == "after"], ["langua
 a_all.round(4).to_csv("results/complaint_share_by_lang_all.csv", encoding="utf-8-sig")
 a_after.round(4).to_csv("results/complaint_share_by_lang_after2w.csv", encoding="utf-8-sig")
 cnt = s[s.label_primary != "no_info"].groupby(["language", "period"]).size().unstack(); cnt.to_csv("results/complaint_n_by_lang.csv", encoding="utf-8-sig")
-# Mention rate (primary + secondary): share of reviews that mention each type at all
+# (old) unweighted mention rate by language, kept for reference
 ex = s[s.label_primary != "no_info"].explode("labels")
 men = (ex.groupby(["language", "labels"]).idx.nunique() / s[s.label_primary != "no_info"].groupby("language").size()).unstack(fill_value=0)
 men.round(4).to_csv("results/complaint_mention_by_lang.csv", encoding="utf-8-sig")
+# MAIN METRIC (from 2026-12-14): mention rate = share of reviews (that give any reason) mentioning each complaint type. No ranking between complaints.
+def mention(df, by, weighted=False):
+    d = df[df.label_primary != "no_info"]
+    ww = d.w if weighted else pd.Series(1.0, index=d.index)
+    e = d.assign(ww=ww).explode("labels")
+    return (e.groupby([e[c] for c in by] + [e.labels]).ww.sum() / ww.groupby([d[c] for c in by]).sum()).unstack(fill_value=0)
+s["pt"] = pd.cut(s.playtime_at_review_min, [-1, 300, 1200, 3000, 10**9], labels=["<5h", "5-20h", "20-50h", "50h+"])
+m_all = mention(s, ["language"]); m_after = mention(s[s.period == "after"], ["language"])
+m_per = mention(s, ["period"], weighted=True); m_pt = mention(s, ["pt"], weighted=True)
+m_all.round(4).to_csv("results/mention_by_lang_all.csv", encoding="utf-8-sig"); m_after.round(4).to_csv("results/mention_by_lang_after2w.csv", encoding="utf-8-sig")
+m_per.round(4).to_csv("results/mention_by_period_weighted.csv", encoding="utf-8-sig"); m_pt.round(4).to_csv("results/mention_by_playtime_weighted.csv", encoding="utf-8-sig")
+m_tot = mention(s.assign(one="all"), ["one"], weighted=True); m_tot.round(4).to_csv("results/mention_overall_weighted.csv", encoding="utf-8-sig")
+print("\n[MENTION by language, all]\n", (m_all*100).round(1).T.to_string()); print("\n[MENTION by language, after 2w]\n", (m_after*100).round(1).T.to_string())
+print("\n[MENTION period, weighted]\n", (m_per*100).round(1).T.to_string()); print("\n[MENTION playtime, weighted]\n", (m_pt*100).round(1).T.to_string())
+print("\n[MENTION overall, weighted]\n", (m_tot*100).round(1).T.to_string())
+# (reference) primary-complaint shares below
 # 4b) Launch 2 weeks vs after (5 languages combined, weighted by actual negative counts)
 b = share(s, ["period"], weighted=True); b.round(4).to_csv("results/complaint_share_by_period_weighted.csv", encoding="utf-8-sig")
 # 4c) By playtime bucket (5 languages combined, weighted)
