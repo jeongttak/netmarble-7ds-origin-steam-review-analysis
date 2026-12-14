@@ -8,6 +8,9 @@ plt.rcParams.update({"font.family": "Malgun Gothic", "axes.unicode_minus": False
 TXT, TXT2, GRID = "#191919", "#666666", "#e6e6e6"
 S1, S2 = "#257de0", "#f47230"
 SEQ = LinearSegmentedColormap.from_list("blue", ["#ffffff", "#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e"])
+import os
+VER = os.environ.get("VER", "api")
+N_INFO = int((pd.read_csv(f"data/sample_neg_1000_labeled_{VER}.csv", encoding="utf-8-sig").label_primary != "no_info").sum())
 LANG = {"english": "영어", "brazilian": "포르투갈어(브)", "russian": "러시아어", "spanish": "스페인어", "schinese": "중국어(간체)"}
 KO = {"bug_perf": "버그·최적화", "launch": "접속·실행불가", "bm": "과금·가챠", "grind": "파밍·성장부담", "balance": "밸런스·난이도",
       "combat": "전투·조작감", "graphics": "그래픽", "content": "콘텐츠부족", "clone": "차별성부족(원신)", "ip_story": "원작·스토리·캐릭터",
@@ -57,9 +60,9 @@ ax.scatter(p.after, y, s=55, color=S1, zorder=3, label="그 이후", edgecolor="
 for yy, (l, af, d) in zip(y, p[["launch", "after", "d"]].values):
     ax.text(max(l, af) + 1, yy, f"{d:+.1f}%p", va="center", fontsize=8.5, color=TXT)
 ax.set_yticks(y, [KO[i] for i in p.index]); ax.set_xlabel("핵심 불만 비중 (%)"); ax.xaxis.grid(True, color=GRID); ax.set_axisbelow(True)
-ax.legend(frameon=False, loc="lower right"); ax.set_xlim(0, 42)
+ax.legend(frameon=False, loc="center right"); ax.set_xlim(0, 42)
 ax.set_title("출시 2주 vs 이후: 버그·접속·전투 불만은 줄고\n밸런스·파밍·콘텐츠·과금 불만이 늘어남", loc="left", fontsize=12, fontweight="bold", color=TXT)
-fig.text(0, -0.03, "5개 언어 비추천 표본 1,000건(정보없음 제외 872건), 언어·기간별 실제 비추천 수로 가중. 비중 2% 이상 유형만.\n" + SRC, fontsize=8, color=TXT2)
+fig.text(0, -0.03, f"5개 언어 비추천 표본 1,000건(정보없음 제외 {N_INFO:,}건), 언어·기간별 실제 비추천 수로 가중. 비중 2% 이상 유형만.\n" + SRC, fontsize=8, color=TXT2)
 fig.savefig("charts/03_complaint_launch_vs_after.png"); plt.close()
 
 # 4) Weekly recommendation rate + update dates (two panels sharing the x axis: rate / review count)
@@ -100,6 +103,6 @@ a2.set_yticks(range(len(top)), [KO[t] for t in top]); a2.tick_params(length=0)
 for s in a2.spines.values(): s.set_visible(False)
 a2.set_title("플레이 시간별 핵심 불만 비중 (%)", loc="left", fontsize=10.5, color=TXT)
 fig.suptitle("초반 이탈자는 '접속·원신 닮음', 오래 한 사람은 '밸런스·과금·파밍'으로 떠남", x=0.01, ha="left", fontsize=12.5, fontweight="bold", color=TXT)
-fig.text(0.01, -0.04, "왼쪽: 전체 16,873건. 오른쪽: 5개 언어 비추천 표본(정보없음 제외 872건), 실제 비추천 수로 가중. 주요 8개 유형만 표시해 열 합계는 100이 아님.\n" + SRC, fontsize=8, color=TXT2)
+fig.text(0.01, -0.04, f"왼쪽: 전체 16,873건. 오른쪽: 5개 언어 비추천 표본(정보없음 제외 {N_INFO:,}건), 실제 비추천 수로 가중. 주요 8개 유형만 표시해 열 합계는 100이 아님.\n" + SRC, fontsize=8, color=TXT2)
 fig.tight_layout(); fig.savefig("charts/05_playtime.png"); plt.close()
 print("ok")

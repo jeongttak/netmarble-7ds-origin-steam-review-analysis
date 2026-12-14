@@ -1,4 +1,4 @@
-"""Analysis step 5: every number is computed from data/reviews_raw.csv (full) and data/sample_neg_1000_labeled_v3.csv (classification sample).
+"""Analysis step 5: every number is computed from data/reviews_raw.csv (full) and data/sample_neg_1000_labeled_<VER>.csv (classification sample; VER env var, default "api" = Claude API labels, "v3" = earlier hand-applied labels).
 Outputs: results/*.csv"""
 import pandas as pd, numpy as np
 LANGS = ["english", "brazilian", "russian", "spanish", "schinese"]
@@ -31,7 +31,9 @@ p = r.groupby("pt", observed=False).voted_up.agg(["mean", "size"]); p["share_of_
 p.round(4).to_csv("results/playtime_buckets.csv", encoding="utf-8-sig"); print(p.round(3).to_string())
 
 # 4) Complaint shares (classification sample, v2 labels)
-s = pd.read_csv("data/sample_neg_1000_labeled_v3.csv", encoding="utf-8-sig")
+import os
+VER = os.environ.get("VER", "api")
+s = pd.read_csv(f"data/sample_neg_1000_labeled_{VER}.csv", encoding="utf-8-sig")
 s["period"] = s.period.replace({"launch_2w": "launch"})
 s["labels"] = (s.label_primary + " " + s.label_secondary.fillna("")).str.split()
 neg = r5[~r5.voted_up].groupby(["language", "period"]).size()          # population negatives

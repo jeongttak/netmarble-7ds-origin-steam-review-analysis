@@ -27,6 +27,9 @@ for i, row in rec.iterrows():
         assert ch[k] in labs
         rec.at[i, "label_primary"] = ch[k]; rec.at[i, "label_secondary"] = " ".join(x for x in labs if x != ch[k])
 rec.drop(columns=["c"]).to_csv("data/sample_recent_neg_241_labeled_v3.csv", index=False, encoding="utf-8-sig")
+import os
+if os.environ.get("VER", "api") == "api":  # Claude API labels (scripts/09_llm_classify.py -> 12_apply_api.py); needs that file
+    rec = pd.read_csv("data/sample_recent_neg_241_labeled_api.csv", encoding="utf-8-sig", dtype={"review_id": str}); rec["c"] = D(rec.created_utc)
 def sh(d):
     d = d[d.label_primary != "no_info"]; return (d.label_primary.value_counts(normalize=True) * 100).round(1).rename(f"n={len(d)}")
 spike = rec.c.between(pd.Timestamp("2026-11-23", tz="UTC"), pd.Timestamp("2026-12-01", tz="UTC"))

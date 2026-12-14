@@ -8,7 +8,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 from taxonomy import CODES_V0, CODES_V2, DESC
 
 src_path, out_path, ver = sys.argv[1], sys.argv[2], sys.argv[3]
-CODES = CODES_V2 if ver == "v2" else CODES_V0
+CODES = CODES_V2 if ver in ("v2", "v3") else CODES_V0
 src = pd.read_csv(src_path, encoding="utf-8-sig", dtype={"review_id": str})
 LANG = {"english":"영어","brazilian":"포르투갈어(브라질)","russian":"러시아어","spanish":"스페인어","schinese":"중국어(간체)"}
 wb = Workbook(); ws = wb.active; ws.title = "정답 입력"
@@ -42,6 +42,11 @@ if ver == "v2":
     rules = ["핵심 불만 = 리뷰어가 가장 강조한 불만. '~인데/하지만' 뒤의 말, 느낌표, 결론의 이유를 보세요"] + rules + [
              "캐릭터 디자인·매력(못생김, 원작 캐릭터 부족) → 원작·스토리·캐릭터",
              "구체적인 측면을 하나라도 말하면 정보없음이 아님 (예: '그래픽 별로' → 그래픽·비주얼)"]
+if ver == "v3":
+    rules = ["핵심 불만 ① 불만을 같은 어조로 나열만 했으면 → 가장 앞에 말한 것",
+             "핵심 불만 ② 나열이 아니면 → 어조로 가장 강조한 것 ('~인데/하지만' 뒤의 말, 느낌표·대문자·욕설, 결론의 이유). '~는 말할 것도 없고'처럼 제쳐 둔 것은 핵심이 아님"] + rules[1:] + [
+             "플레이 도중 서버 끊김·랙 → 버그·최적화 / 접속·로그인 자체가 안 됨 → 접속·실행불가",
+             "튜토리얼이 버그로 막혀 진행 불가 → 버그·최적화 / 튜토리얼이 강제·불친절 → UX·안내"]
 for t in rules: cs.append([t])
 cs.column_dimensions["A"].width = 24; cs.column_dimensions["B"].width = 12; cs.column_dimensions["C"].width = 70
 for c in cs[1]: c.font = Font(bold=True); c.fill = grey
