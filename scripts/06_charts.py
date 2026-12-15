@@ -52,19 +52,21 @@ fig.text(0.01, -0.02, "비추천 리뷰 표본(언어당 200건)을 Claude API�
          "'이후만' 칸은 언어당 40~60건이라 오차가 큼.\n" + SRC, fontsize=8, color=TXT2)
 fig.tight_layout(); fig.savefig("charts/02_complaint_share_by_language.png"); plt.close()
 
-# 3) Complaint types: first 2 weeks vs after (5 languages combined, weighted by actual negative count)
-p = pd.read_csv("results/mention_by_period_weighted.csv", index_col=0).T * 100
-p = p[(p.max(axis=1) >= 5)].copy(); p["d"] = p.after - p.launch; p = p.sort_values("d")
-fig, ax = plt.subplots(figsize=(7.5, 5)); y = np.arange(len(p))
-ax.hlines(y, p.launch, p.after, color="#bbbbbb", lw=2)
-ax.scatter(p.launch, y, s=55, color=S2, zorder=3, label="출시 2주", edgecolor="white", linewidth=1.5)
-ax.scatter(p.after, y, s=55, color=S1, zorder=3, label="그 이후", edgecolor="white", linewidth=1.5)
-for yy, (l, af, d) in zip(y, p[["launch", "after", "d"]].values):
-    ax.text(max(l, af) + 1, yy, f"{d:+.1f}%p", va="center", fontsize=8.5, color=TXT)
+# 3) Complaint mention rate in 3 periods (launch 2 weeks / stable / since 2.0), 5 languages, weighted by real negatives
+p = pd.read_csv("results/mention_by_3periods_weighted.csv", index_col=0).T * 100
+ov = pd.read_csv("results/periods3_overview.csv", index_col=0)
+p = p[(p.max(axis=1) >= 8)].copy(); p["d"] = p["3_since_2.0"] - p["1_launch"]; p = p.sort_values("d")
+fig, ax = plt.subplots(figsize=(8, 5.2)); y = np.arange(len(p))
+ax.hlines(y, p[["1_launch", "2_stable", "3_since_2.0"]].min(axis=1), p[["1_launch", "2_stable", "3_since_2.0"]].max(axis=1), color="#dddddd", lw=2)
+for col, colr, lab in [("1_launch", S2, "출시 2주 (3/16~3/29)"), ("2_stable", "#84b9f3", "안정기 (3/30~8/24)"), ("3_since_2.0", "#1b64be", "2.0 이후 (8/25~12/11)")]:
+    ax.scatter(p[col], y, s=58, color=colr, zorder=3, label=f"{lab}, n={int(ov.loc[col, 'classified_with_reason'])}", edgecolor="white", linewidth=1.5)
+for yy, (mx, d) in zip(y, p[["d"]].assign(mx=p[["1_launch", "2_stable", "3_since_2.0"]].max(axis=1))[["mx", "d"]].values):
+    ax.text(mx + 1.2, yy, f"{d:+.1f}%p", va="center", fontsize=8.5, color=TXT)
 ax.set_yticks(y, [KO[i] for i in p.index]); ax.set_xlabel("불만 언급률 (%)"); ax.xaxis.grid(True, color=GRID); ax.set_axisbelow(True)
-ax.legend(frameon=False, loc="center right"); ax.set_xlim(0, 56)
-ax.set_title("출시 2주 vs 이후: 버그 불만은 그대로 남고\n과금·파밍·밸런스·콘텐츠·운영 불만이 더해짐", loc="left", fontsize=12, fontweight="bold", color=TXT)
-fig.text(0, -0.03, f"5개 언어 비추천 표본 1,000건(정보없음 제외 {N_INFO:,}건), 언어·기간별 실제 비추천 수로 가중. 언급률 = 그 불만을 언급한 리뷰 비율(여러 개 셈). 5% 이상 유형만.\n" + SRC, fontsize=8, color=TXT2)
+ax.legend(frameon=False, loc="lower right", fontsize=8.5); ax.set_xlim(0, 56)
+ax.set_title("세 구간의 불만 변화: 과금·운영은 계속 늘고, 첫인상 불만은 줄고,\n버그는 안정기까지 그대로였다가 2.0 이후에야 줄어듦", loc="left", fontsize=12, fontweight="bold", color=TXT)
+fig.text(0, -0.08, "5개 언어 비추천. 출시 2주·안정기는 표본 1,000건, 2.0 이후는 241건 전부. 언어·구간별 실제 비추천 수로 가중. 숫자 = 출시 2주 → 2.0 이후 변화.\n"
+         "언급률 = 이유 있는 리뷰 중 그 불만을 언급한 비율(여러 개 셈). 한 구간이라도 8% 이상인 유형만. 안정기 n=217이라 약 ±7%p 오차.\n" + SRC, fontsize=8, color=TXT2)
 fig.savefig("charts/03_complaint_launch_vs_after.png"); plt.close()
 
 # 4) Weekly recommendation rate + update dates (two panels sharing the x axis: rate / review count)

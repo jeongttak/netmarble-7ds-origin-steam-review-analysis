@@ -82,3 +82,27 @@ print("\n[mention rate]\n", (men*100).round(1).T.to_string())
 print("\n[period, weighted]\n", (b*100).round(1).T.to_string())
 print("\n[playtime, weighted]\n", (c*100).round(1).T.to_string(), "\n n:", c_n.to_dict())
 print("\nno_info share by language:", noinfo.round(3).to_dict())
+
+# 5) THREE PERIODS (added 2026-12-15): launch 2 weeks (03-16~03-29) / stable (03-30~08-24) / since 2.0 (08-25~)
+#    launch & stable: the 1,000 sample; since 2.0: ALL 241 negatives in the 5 languages (data/sample_recent_neg_241_labeled_<VER>.csv).
+#    Combined over languages with weights = real negatives per language x period / reviews used.
+T2, T3 = pd.Timestamp("2026-03-30", tz="UTC"), pd.Timestamp("2026-08-25", tz="UTC")
+def per3(c): return np.where(c < T2, "1_launch", np.where(c < T3, "2_stable", "3_since_2.0"))
+r["p3"] = per3(pd.to_datetime(r.created_utc, utc=True, format="ISO8601")); r5 = r[r.language.isin(LANGS)]
+rec = pd.read_csv(f"data/sample_recent_neg_241_labeled_{VER}.csv", encoding="utf-8-sig")
+s3 = s.drop(columns=["w"]).assign(p3=per3(pd.to_datetime(s.created_utc, utc=True, format="ISO8601")))
+s3 = pd.concat([s3[s3.p3 != "3_since_2.0"], rec.assign(p3="3_since_2.0")], ignore_index=True)
+s3["labels"] = (s3.label_primary + " " + s3.label_secondary.fillna("")).str.split()
+neg3 = r5[~r5.voted_up].groupby(["language", "p3"]).size(); used3 = s3.groupby(["language", "p3"]).size()
+s3["w"] = [neg3[(l, p)] / used3[(l, p)] for l, p in zip(s3.language, s3.p3)]
+m3 = mention(s3, ["p3"], weighted=True); m3.round(4).to_csv("results/mention_by_3periods_weighted.csv", encoding="utf-8-sig")
+n3 = s3[s3.label_primary != "no_info"].groupby("p3").size()
+rec3 = pd.DataFrame({"rec_rate_all29": r.groupby("p3").voted_up.mean(), "reviews_all29": r.groupby("p3").size(),
+                     "rec_rate_5lang": r5.groupby("p3").voted_up.mean(), "neg_5lang": r5[~r5.voted_up].groupby("p3").size(),
+                     "neg_share_50h+_all29": r[~r.voted_up].groupby("p3").playtime_at_review_min.apply(lambda x: (x >= 3000).mean()),
+                     "neg_share_lt5h_all29": r[~r.voted_up].groupby("p3").playtime_at_review_min.apply(lambda x: (x < 300).mean()),
+                     "classified_with_reason": n3})
+rec3.round(4).to_csv("results/periods3_overview.csv", encoding="utf-8-sig")
+ml3 = s3[s3.label_primary != "no_info"]; ml3 = mention(ml3, ["language", "p3"])  # per language, unweighted (small n in stable/2.0: 33-48 / 5-36)
+ml3.round(4).to_csv("results/mention_by_lang_3periods.csv", encoding="utf-8-sig")
+print("\n[3 PERIODS overview]\n", rec3.round(3).T.to_string()); print("\n[3 PERIODS mention, weighted]\n", (m3*100).round(1).T.to_string())
